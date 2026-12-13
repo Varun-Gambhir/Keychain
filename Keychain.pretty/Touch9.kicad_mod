@@ -1,0 +1,1 @@
+(footprint "Touch9"(version 20240108)(generator pcbnew)(layer "F.Cu")(property "Reference" "REF**" (at 0 0)(layer "F.SilkS") hide (effects(font(size 1.27 1.27))))(property "Value" "Touch9" (at 0 0)(layer "F.Fab") hide (effects(font(size 1.27 1.27))))(pad "1" smd circle(at 0 0)(size 8.2 8.2)(layers "F.Cu")))

@@ -1,0 +1,9 @@
+.DS_Store
+.history/
+*.kicad_prl
+*.lck
+*-backups/
+Rev*-backup/
+RevC-front-cell/
+Gerbers-Rev[B-E]/
+Keychain-Rev[B-E]-Gerbers.zip
