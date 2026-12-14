@@ -1,0 +1,36 @@
+Qty per build,References,Part or value,Package or specification,Notes
+1,U4,Espressif ESP32-C3FH4,"QFN32 5x5 mm, 0.5 mm pitch, exposed pad",4 MB in package. No separate flash
+1,U1,TP4056,ESOP-8 grounded exposed pad,Check thermal land dimensions
+1,U2,AP2112K-3.3,SOT-23-5,3.3 V regulator
+1,U3,TTP223-BA6,SOT-23-6,Active-low touch
+1,U5,USBLC6-2SC6,SOT-23-6,USB ESD
+1,Q1,AO3401A,SOT-23 P-MOSFET,Power path
+1,D1,B5819W,SOD-123 Schottky,USB supply path
+1,J2,GCT USB4105,16-pin USB-C top mount,Check USB4105 suffix against mounting slots
+0,AE1,2.4 GHz meandered inverted-F antenna,Printed on PCB,No external antenna or connector
+1,Y1,40 MHz crystal,"3225 4-pad, 10 pF load, +/-10 ppm",Check frequency on assembled PCB
+1,J1,SH1106 OLED module,"1.3 inch 128x64 3.3 V I2C, 35.4x33.5 mm",GND VCC SCL SDA
+1,BT1,Protected 1S LiPo,"Protected 1S LiPo 20 x 20 x 5 mm, 4.2 V charge","Verify capacity, current limits and R1 before assembly"
+1,JP1,RUN header,"1x2, 2.54 mm pitch, 0.64 mm square",Low profile posts. Separate removable shunt
+1,E1,Case touch electrode,Copper foil behind insulating case wall,One short insulated lead to TOUCH
+1,R1,10 kohm 1%,0805,
+1,R2,10 kohm,0603,
+2,R3 R4,5.1 kohm 1%,0402,
+2,R5 R6,22 ohm,0402,
+4,R7 R8 R9 R10,10 kohm,0402,
+6,C1 C2 C3 C4 C6 C16,10 uF 10 V,0805 X5R/X7R,
+6,C5 C9 C10 C11 C15 C18,100 nF,0402 X5R/X7R 10 V suggested,
+2,C7 C8,15 pF,0402 C0G,Initial tuning value
+2,C12 C17,1 uF,0402 X5R/X7R 10 V suggested,
+2,C13 C14,1.5 pF,0201 C0G RF,Initial tuning value
+1,L1,24 nH,0402 high Q,Initial tuning value
+1,L2,2.4 nH,0201 high Q RF,Initial tuning value
+1,L3,2 nH,0603 rated at least 500 mA,
+1,PCB,Rev L carrier,"36.8 x 41 mm, 2 layers, 1.2 mm","Check stackup, impedance and filled vias before fabrication"
+1,JP1 accessory,2.54 mm removable shunt,"Low profile, 4.45 mm nominal body height",Check pin engagement
+4,J1 pins,OLED header pins,"2.54 mm pitch, 0.64 mm square, 5.55 mm nominal length",If not supplied. Verify 2 mm PCB gap
+1,E1 accessory,Insulated lead,Short flexible wire,Secure to case electrode
+1,BT1 accessory,Smooth rigid insulating plate,26 x 21.6 x 0.30 mm,USB edge relief 10.8 x 0.60 mm and four 1.6 mm corner chamfers per Insulator-J.step. Independently supported
+4,H1 H2 H3 H4,Mounting sets,"M2 screws, insulating washers, 2 mm insulated spacers",Select lengths for revised enclosure
+1,Case,Rev J enclosure for Rev L,Left ear touch and bottom-right PCB antenna,Key ring at bottom left viewed from display
+0,TP1 TP2 TP3 TP4,PCB test pads,EN GND SCL/BOOT(GPIO9) GND,No components required

@@ -1,0 +1,41 @@
+x 147 0.08999999999999986
+y 91 0.10000000000000142
+z 29 0.15857142857142859
+openEMS - fixed number of threads: 6
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 147x91x29 --> 387933 FDTD cells 
+FDTD timestep is: 9.64229e-14 s; Nyquist rate: 1264 timesteps @4.10244e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 18007 timesteps (1.73629e-09s)
+Max. number of timesteps: 180000 ( --> 9.99611 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.108175 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         6320 || Speed:  594.0 MC/s ( 1531 TS/s) || Energy: ~2.46e-16 (- 0.00dB)
+[@        8s] Timestep:        14852 || Speed:  816.9 MC/s ( 2106 TS/s) || Energy: ~1.68e-14 (- 1.62dB)
+[@       12s] Timestep:        24648 || Speed:  921.4 MC/s ( 2375 TS/s) || Energy: ~4.55e-15 (- 7.31dB)
+[@       16s] Timestep:        34128 || Speed:  916.4 MC/s ( 2362 TS/s) || Energy: ~3.38e-16 (-18.59dB)
+[@       20s] Timestep:        43924 || Speed:  922.6 MC/s ( 2378 TS/s) || Energy: ~4.99e-17 (-26.90dB)
+[@       24s] Timestep:        53404 || Speed:  891.4 MC/s ( 2298 TS/s) || Energy: ~1.88e-17 (-31.14dB)
+[@       28s] Timestep:        63200 || Speed:  947.5 MC/s ( 2442 TS/s) || Energy: ~9.49e-18 (-34.11dB)
+RunFDTD: end-criteria of -40dB reached after 65728 timesteps (-43.48dB)
+Time for 65728 iterations with 387933 cells : 29.6785 sec
+Speed: 859.143 MCells/s 
+2231.0 -8.804985394287678 (32.82229822808183-26.464559409857458j)
+2400.0 -3.121338631980373 (9.818362145944187+15.88739863309682j)
+2442.0 -2.380369322717789 (8.102348836935326+21.55271487559028j)
+2484.0 -1.8341567950617865 (6.754698354208567+26.467987640132943j)

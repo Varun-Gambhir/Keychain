@@ -1,0 +1,36 @@
+[(18.15, 35.1, 19.05, 40.0), (18.15, 39.5, 22.4, 40.0), (19.7, 35.1, 20.2, 40.0), (21.9, 36.86, 22.4, 40.0), (21.9, 36.86, 24.4, 37.36), (23.9, 36.86, 24.4, 40.0), (23.9, 39.5, 26.6, 40.0), (26.6, 36.86, 27.1, 40.0), (26.6, 36.86, 29.1, 37.36), (28.6, 36.86, 29.1, 40.0), (28.6, 39.5, 31.3, 40.0), (31.3, 35.92, 31.8, 40.0)]
+x 101 0.17999999999999972
+y 71 0.14999999999999858
+z 27 0.22199999999999998
+openEMS - fixed number of threads: 6
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 101x71x27 --> 193617 FDTD cells 
+FDTD timestep is: 1.59459e-13 s; Nyquist rate: 764 timesteps @4.10419e+09 Hz
+Excitation signal length is: 10889 timesteps (1.73635e-09s)
+Max. number of timesteps: 180000 ( --> 16.5304 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.052347 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:        16617 || Speed:  795.7 MC/s ( 4110 TS/s) || Energy: ~1.05e-15 (-10.68dB)
+[@        8s] Timestep:        34189 || Speed:  847.3 MC/s ( 4376 TS/s) || Energy: ~7.81e-18 (-31.96dB)
+RunFDTD: end-criteria of -40dB reached after 42784 timesteps (-42.22dB)
+Time for 42784 iterations with 193617 cells : 10.045 sec
+Speed: 824.657 MCells/s 
+2424.0 -25.382463867378846 (50.01861118431259-5.389949987345456j)
+2400.0 -16.067475221812668 (68.54750006387688-1.9095593060526255j)
+2442.0 -17.96748992444127 (39.47217956272514-4.155605586265464j)
+2484.0 -8.92702366974142 (23.730286350359023+2.5946848146216595j)

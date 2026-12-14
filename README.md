@@ -1,3 +1,6 @@
+> **Latest prototype: [Rev L](RevL/README.md)** | [KiCad ZIP](Keychain-RevL.zip) | [Gerbers and drills](RevL/Keychain-RevL-Gerbers.zip) | [RF simulation](RevL/RF/README.md)
+> Use the matching two-layer Rev L files together. Hardware validation is pending.
+
 # Keychain Rev G • ESP32-C3FH4 prototype
 
 Open Keychain.kicad_pro in KiCad 10. The SuperMini version is archived in [RevF](RevF/). Use only the Rev G project for the bare IC. The PCB is routed, but has not been fabricated, tuned or bench tested.
