@@ -1,0 +1,55 @@
+[(18.15, 35.1, 19.05, 40.0), (18.15, 39.5, 22.4, 40.0), (19.7, 35.1, 20.2, 40.0), (21.9, 36.86, 22.4, 40.0), (21.9, 36.86, 24.4, 37.36), (23.9, 36.86, 24.4, 40.0), (23.9, 39.5, 26.6, 40.0), (26.6, 36.86, 27.1, 40.0), (26.6, 36.86, 29.1, 37.36), (28.6, 36.86, 29.1, 40.0), (28.6, 39.5, 31.49, 40.0), (31.49, 35.92, 31.99, 40.0)]
+x 148 0.08999999999999986
+y 92 0.10000000000000142
+z 40 0.15857142857142859
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 148x92x40 --> 544640 FDTD cells 
+FDTD timestep is: 1.13705e-13 s; Nyquist rate: 1072 timesteps @4.102e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 15270 timesteps (1.73627e-09s)
+Max. number of timesteps: 180000 ( --> 11.7878 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.398789 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         3216 || Speed:  411.7 MC/s (  756 TS/s) || Energy: ~2.05e-18 (- 0.00dB)
+[@        8s] Timestep:         6700 || Speed:  451.7 MC/s (  829 TS/s) || Energy: ~3.91e-15 (- 0.00dB)
+[@       12s] Timestep:        10184 || Speed:  473.2 MC/s (  869 TS/s) || Energy: ~7.31e-15 (- 0.11dB)
+[@       16s] Timestep:        13400 || Speed:  416.3 MC/s (  764 TS/s) || Energy: ~9.49e-15 (- 0.24dB)
+[@       20s] Timestep:        16884 || Speed:  467.0 MC/s (  857 TS/s) || Energy: ~7.78e-15 (- 1.11dB)
+[@       25s] Timestep:        20368 || Speed:  444.0 MC/s (  815 TS/s) || Energy: ~2.37e-15 (- 6.27dB)
+[@       29s] Timestep:        24120 || Speed:  508.5 MC/s (  934 TS/s) || Energy: ~1.59e-15 (- 8.00dB)
+[@       33s] Timestep:        28140 || Speed:  510.2 MC/s (  937 TS/s) || Energy: ~4.95e-16 (-13.07dB)
+[@       37s] Timestep:        31624 || Speed:  451.7 MC/s (  829 TS/s) || Energy: ~2.43e-16 (-16.16dB)
+[@       41s] Timestep:        35108 || Speed:  455.2 MC/s (  836 TS/s) || Energy: ~5.97e-17 (-22.25dB)
+[@       45s] Timestep:        38860 || Speed:  497.0 MC/s (  912 TS/s) || Energy: ~4.32e-17 (-23.66dB)
+[@       49s] Timestep:        42612 || Speed:  496.5 MC/s (  912 TS/s) || Energy: ~9.35e-18 (-30.31dB)
+[@       54s] Timestep:        46632 || Speed:  523.1 MC/s (  961 TS/s) || Energy: ~9.58e-18 (-30.20dB)
+[@       58s] Timestep:        51188 || Speed:  617.0 MC/s ( 1133 TS/s) || Energy: ~9.26e-18 (-30.35dB)
+[@     1m02s] Timestep:        55744 || Speed:  613.4 MC/s ( 1126 TS/s) || Energy: ~3.18e-18 (-34.98dB)
+[@     1m06s] Timestep:        62176 || Speed:  862.8 MC/s ( 1584 TS/s) || Energy: ~2.65e-18 (-35.78dB)
+[@     1m10s] Timestep:        68608 || Speed:  868.9 MC/s ( 1595 TS/s) || Energy: ~2.38e-18 (-36.25dB)
+[@     1m14s] Timestep:        75040 || Speed:  868.3 MC/s ( 1594 TS/s) || Energy: ~1.77e-18 (-37.53dB)
+[@     1m18s] Timestep:        81472 || Speed:  855.1 MC/s ( 1570 TS/s) || Energy: ~1.39e-18 (-38.57dB)
+[@     1m22s] Timestep:        87904 || Speed:  869.5 MC/s ( 1596 TS/s) || Energy: ~8.36e-19 (-40.79dB)
+RunFDTD: end-criteria of -40dB reached after 87904 timesteps (-40.79dB)
+Time for 87904 iterations with 544640 cells : 82.4215 sec
+Speed: 580.868 MCells/s 
+2302.0 -31.37790659457943 (49.184351775089986-2.5499929989274492j)
+2400.0 -6.154422286757731 (18.93842968564791+15.721673725822509j)
+2442.0 -4.093725776988432 (13.9967072752277+22.14849122783899j)
+2484.0 -2.8808356424260815 (10.795770007414355+27.512314283160165j)

@@ -1,0 +1,5 @@
+run,end target reached,last sampled energy dB,max BLE change dB removing last 20 percent,max impedance change ohm,unused copper warnings
+U1.2hood,True,-50.57,0.035,0.054,12
+U1.2hoodfine,False,-46.03,0.011,0.261,14
+W1.2hood,True,-50.94,0.072,0.117,22
+W1.2hoodfine,True,-50.00,0.066,0.48,14

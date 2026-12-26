@@ -1,0 +1,75 @@
+[(18.15, 35.1, 19.05, 40.0), (18.15, 39.5, 22.4, 40.0), (19.7, 35.1, 20.2, 40.0), (21.9, 36.86, 22.4, 40.0), (21.9, 36.86, 24.4, 37.36), (23.9, 36.86, 24.4, 40.0), (23.9, 39.5, 26.6, 40.0), (26.6, 36.86, 27.1, 40.0), (26.6, 36.86, 29.1, 37.36), (28.6, 36.86, 29.1, 40.0), (28.6, 39.5, 31.49, 40.0), (31.49, 36.61, 31.99, 40.0)]
+x 148 0.08999999999999986
+y 92 0.10000000000000142
+z 40 0.15857142857142859
+openEMS - fixed number of threads: 1
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 148x92x40 --> 544640 FDTD cells 
+FDTD timestep is: 1.13705e-13 s; Nyquist rate: 1072 timesteps @4.102e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 15270 timesteps (1.73627e-09s)
+Max. number of timesteps: 180000 ( --> 11.7878 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.806239 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1340 || Speed:  178.0 MC/s (  327 TS/s) || Energy: ~2.72e-21 (- 0.00dB)
+[@        8s] Timestep:         2680 || Speed:  167.7 MC/s (  308 TS/s) || Energy: ~1.43e-19 (- 0.00dB)
+[@       13s] Timestep:         4020 || Speed:  151.9 MC/s (  279 TS/s) || Energy: ~2.06e-18 (- 0.00dB)
+[@       17s] Timestep:         5360 || Speed:  156.6 MC/s (  288 TS/s) || Energy: ~1.10e-16 (- 0.51dB)
+[@       22s] Timestep:         6700 || Speed:  152.7 MC/s (  280 TS/s) || Energy: ~3.92e-15 (- 0.00dB)
+[@       27s] Timestep:         8040 || Speed:  146.9 MC/s (  270 TS/s) || Energy: ~5.35e-15 (- 0.00dB)
+[@       31s] Timestep:         9112 || Speed:  140.6 MC/s (  258 TS/s) || Energy: ~8.37e-15 (- 0.00dB)
+[@       36s] Timestep:        10452 || Speed:  152.1 MC/s (  279 TS/s) || Energy: ~7.20e-15 (- 0.65dB)
+[@       41s] Timestep:        11792 || Speed:  152.6 MC/s (  280 TS/s) || Energy: ~8.75e-15 (- 1.14dB)
+[@       46s] Timestep:        13132 || Speed:  153.1 MC/s (  281 TS/s) || Energy: ~9.09e-15 (- 0.97dB)
+[@       50s] Timestep:        14472 || Speed:  152.2 MC/s (  279 TS/s) || Energy: ~1.13e-14 (- 0.02dB)
+[@       55s] Timestep:        15812 || Speed:  149.2 MC/s (  274 TS/s) || Energy: ~5.31e-15 (- 3.31dB)
+[@     1m00s] Timestep:        17152 || Speed:  153.3 MC/s (  282 TS/s) || Energy: ~4.88e-15 (- 3.67dB)
+[@     1m05s] Timestep:        18492 || Speed:  159.1 MC/s (  292 TS/s) || Energy: ~1.99e-15 (- 7.56dB)
+[@     1m09s] Timestep:        19832 || Speed:  152.8 MC/s (  281 TS/s) || Energy: ~2.75e-15 (- 6.16dB)
+[@     1m13s] Timestep:        20904 || Speed:  144.9 MC/s (  266 TS/s) || Energy: ~2.13e-15 (- 7.28dB)
+[@     1m18s] Timestep:        22244 || Speed:  149.3 MC/s (  274 TS/s) || Energy: ~6.98e-16 (-12.12dB)
+[@     1m23s] Timestep:        23584 || Speed:  156.9 MC/s (  288 TS/s) || Energy: ~8.36e-16 (-11.34dB)
+[@     1m28s] Timestep:        24924 || Speed:  160.2 MC/s (  294 TS/s) || Energy: ~8.88e-16 (-11.08dB)
+[@     1m32s] Timestep:        26264 || Speed:  161.4 MC/s (  296 TS/s) || Energy: ~3.98e-16 (-14.56dB)
+[@     1m37s] Timestep:        27604 || Speed:  165.7 MC/s (  304 TS/s) || Energy: ~1.52e-16 (-18.75dB)
+[@     1m41s] Timestep:        28944 || Speed:  166.7 MC/s (  306 TS/s) || Energy: ~2.22e-16 (-17.10dB)
+[@     1m45s] Timestep:        30284 || Speed:  166.6 MC/s (  306 TS/s) || Energy: ~2.04e-16 (-17.47dB)
+[@     1m50s] Timestep:        31624 || Speed:  168.0 MC/s (  309 TS/s) || Energy: ~8.36e-17 (-21.34dB)
+[@     1m54s] Timestep:        32964 || Speed:  165.5 MC/s (  304 TS/s) || Energy: ~3.79e-17 (-24.77dB)
+[@     1m58s] Timestep:        34304 || Speed:  166.3 MC/s (  305 TS/s) || Energy: ~5.18e-17 (-23.41dB)
+[@     2m03s] Timestep:        35644 || Speed:  167.3 MC/s (  307 TS/s) || Energy: ~4.18e-17 (-24.35dB)
+[@     2m07s] Timestep:        36984 || Speed:  165.0 MC/s (  303 TS/s) || Energy: ~1.88e-17 (-27.82dB)
+[@     2m12s] Timestep:        38324 || Speed:  166.3 MC/s (  305 TS/s) || Energy: ~1.56e-17 (-28.63dB)
+[@     2m16s] Timestep:        39664 || Speed:  164.6 MC/s (  302 TS/s) || Energy: ~2.00e-17 (-27.55dB)
+[@     2m20s] Timestep:        41004 || Speed:  166.3 MC/s (  305 TS/s) || Energy: ~1.62e-17 (-28.48dB)
+[@     2m25s] Timestep:        42344 || Speed:  167.8 MC/s (  308 TS/s) || Energy: ~1.10e-17 (-30.16dB)
+[@     2m29s] Timestep:        43684 || Speed:  166.6 MC/s (  306 TS/s) || Energy: ~1.07e-17 (-30.27dB)
+[@     2m34s] Timestep:        45024 || Speed:  162.6 MC/s (  299 TS/s) || Energy: ~1.12e-17 (-30.08dB)
+[@     2m38s] Timestep:        46096 || Speed:  144.7 MC/s (  266 TS/s) || Energy: ~6.27e-18 (-32.59dB)
+[@     2m42s] Timestep:        47436 || Speed:  154.3 MC/s (  283 TS/s) || Energy: ~6.12e-18 (-32.69dB)
+[@     2m47s] Timestep:        48776 || Speed:  162.0 MC/s (  298 TS/s) || Energy: ~6.62e-18 (-32.36dB)
+[@     2m52s] Timestep:        50116 || Speed:  148.2 MC/s (  272 TS/s) || Energy: ~6.43e-18 (-32.48dB)
+[@     2m56s] Timestep:        51188 || Speed:  139.8 MC/s (  257 TS/s) || Energy: ~2.61e-18 (-36.39dB)
+[@     3m00s] Timestep:        52260 || Speed:  136.7 MC/s (  251 TS/s) || Energy: ~8.81e-19 (-41.11dB)
+RunFDTD: end-criteria of -40dB reached after 52260 timesteps (-41.11dB)
+Time for 52260 iterations with 544640 cells : 180.776 sec
+Speed: 157.448 MCells/s 
+2430.0 -44.9069925693886 (49.67840999752834-0.4664604573528208j)
+2400.0 -16.42259246837691 (67.64798742879735-2.0189972815195243j)
+2442.0 -23.941621927536843 (44.13198501944146+1.150966984024393j)
+2484.0 -11.439968880642734 (30.056197700718602+8.191358206965786j)

@@ -1,0 +1,6 @@
+U i2c 60
+U uart 162
+U rail 72
+V i2c 60
+V uart 162
+V rail 72

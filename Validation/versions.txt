@@ -1,0 +1,11 @@
+sexpdata==1.0.2
+shapely==2.2.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+cadquery==2.8.0
+trimesh==5.2.5
+manifold3d==4.0.0
+markdown==3.11.4
+rtree==1.4.1
+gerbonara==1.6.3

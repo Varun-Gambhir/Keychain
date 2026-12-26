@@ -1,0 +1,5 @@
+run,board,trim_mm,spatial_mesh,hood,convergence,lumped,worst35_dB,worst35_MHz,worst50_dB,worst50_MHz,at35_2402_dB,at35_2480_dB,Z2402_R,Z2402_X,Z2440_R,Z2440_X,Z2480_R,Z2480_X
+U-y330-Cser1p5-hood-sheet-z2long-260k,U-y330,1.04,z2,hood,CONV 136151 steps -50dB,L2=1.5e-12,-10.88,2402,-8.1,2402,-10.88,-12.14,23.53,12.7,39.36,14.44,57.85,-2.19
+U-y330-Cser1p5-hood-sheet-z3long,U-y330,1.04,z3,hood,CONV 126636 steps -50dB,L2=1.5e-12,-10.51,2480,-9.94,2402,-12.48,-10.51,28.87,14.3,47.98,11.33,59.81,-14.22
+U-y318-Cser1p5-hood-sheet-z2long-260k,U-y318,0.92,z2,hood,CONV 134248 steps -50dB,L2=1.5e-12,-11.23,2480,-8.96,2402,-11.7,-11.23,26.03,13.57,43.66,13.26,59.77,-8.21
+U-y318-Cser1p5-hood-sheet-z3long-260k,U-y318,0.92,z3,hood,CONV 129404 steps -50dB,L2=1.5e-12,-9.69,2480,-11.11,2402,-13.15,-9.69,32.15,14.87,52.46,8.39,58.9,-20.53

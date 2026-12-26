@@ -1,0 +1,8 @@
+U 20 x 30 x 5 mm conductor verified. Reference 35 ohms
+Time for 65044 iterations with 1.90927e+06 cells : 312.239 sec
+Reached -50 dB True
+Previous worst -2.6372 dB, new worst -2.6366 dB at 2480 MHz, max absolute change 0.0026 dB
+W 20 x 30 x 5 mm conductor verified. Reference 50 ohms
+Time for 69920 iterations with 1.90927e+06 cells : 324.421 sec
+Reached -50 dB True
+Previous worst -1.2936 dB, new worst -1.2967 dB at 2480 MHz, max absolute change 0.0125 dB

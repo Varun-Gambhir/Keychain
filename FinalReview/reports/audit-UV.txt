@@ -1,0 +1,18 @@
+REV U
+Mechanical anchors verified against T
+Key connector, regulator, crystal and protection pin order verified
+48 placement entries checked, including module, test, and DNP locations
+Via drill near or in pad [('AE1', '2', 117.9, 105.35), ('U4', '33', 111.0, 88.7), ('U4', '33', 110.0, 89.6), ('U4', '33', 111.0, 89.6), ('U4', '33', 110.0, 88.7)]
+DRC/ERC and schematic parity verified
+Keychain-PTH.drl 108 records
+Keychain-NPTH.drl 4 records
+ZIP contents identical to fabrication directory
+REV V
+Mechanical anchors verified against T
+Key connector, regulator, crystal and protection pin order verified
+38 placement entries checked, including module, test, and DNP locations
+Via drill near or in pad [('AE1', '2', 117.9, 105.35), ('U4', '0', 111.0, 88.7), ('U4', '0', 111.0, 89.6), ('U4', '0', 110.0, 89.6), ('U4', '0', 110.0, 88.7)]
+DRC/ERC and schematic parity verified
+Keychain-PTH.drl 94 records
+Keychain-NPTH.drl 4 records
+ZIP contents identical to fabrication directory

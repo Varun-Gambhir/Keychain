@@ -1,0 +1,24 @@
+* ['RX', 110, 75, 6, 80, 0]
+.options method=gear reltol=0.0005
+Vs in 0 pulse(0 3.3 1n 6n 6n 400n 900n)
+Rs in a 80
+L0 a t0 1813.9686182325484p
+R0 t0 b 0.008329792555780985
+C0 b 0 0.14991476183740068p
+L1 b t1 1813.9686182325484p
+R1 t1 c 0.008329792555780985
+C1 c 0 0.14991476183740068p
+L2 c t2 1813.9686182325484p
+R2 t2 d 0.008329792555780985
+C2 d 0 0.14991476183740068p
+L3 d t3 1813.9686182325484p
+R3 t3 out 0.008329792555780985
+C3 out 0 0.14991476183740068p
+Cout out 0 75.0p
+.tran 0.1n 800n
+.meas tran vmax MAX v(out)
+.meas tran vmin MIN v(out)
+.meas tran vhigh find v(out) at=300n
+.meas tran vlow find v(out) at=780n
+.meas tran delay trig v(in) val=1.65 rise=1 targ v(out) val=2.31 rise=1
+.end

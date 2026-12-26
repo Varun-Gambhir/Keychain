@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "date": "2026-12-20T17:51:41",
+    "generator": "KiCad 10.0.8",
+    "project": "Keychain",
+    "board_name": "Keychain"
+  },
+  "board": {
+    "has_outline": true,
+    "width": "36.8000 mm",
+    "height": "41.0000 mm",
+    "area": "1504.444 mm²",
+    "front_component_density": "5.61",
+    "back_component_density": "13.29",
+    "front_copper_area": "1337.41 mm²",
+    "back_copper_area": "1275.565 mm²",
+    "min_track_clearance": "0.1562 mm",
+    "min_track_width": "0.1500 mm",
+    "min_drill_diameter": "0.2500 mm",
+    "board_thickness": "1.2000 mm",
+    "front_footprint_area": "84.401 mm²",
+    "back_footprint_area": "199.964 mm²",
+    "front_footprint_density": "5.61",
+    "back_footprint_density": "13.29"
+  },
+  "pads": {
+    "through_hole": 19,
+    "smd": 139,
+    "connector": 0,
+    "npth": 4,
+    "castellated": 0,
+    "press_fit": 0
+  },
+  "vias": {
+    "through": 89,
+    "blind": 0,
+    "buried": 0,
+    "micro": 0
+  },
+  "components": {
+    "tht": {
+      "front": 0,
+      "back": 2,
+      "total": 2
+    },
+    "smd": {
+      "front": 0,
+      "back": 29,
+      "total": 29
+    },
+    "unspecified": {
+      "front": 7,
+      "back": 15,
+      "total": 22
+    },
+    "total": {
+      "front": 7,
+      "back": 46,
+      "total": 53
+    }
+  },
+  "drill_holes": [
+    {
+      "count": 89,
+      "shape": "Round",
+      "x_size": "0.2500 mm",
+      "y_size": "0.2500 mm",
+      "plated": true,
+      "source": "Via",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 15,
+      "shape": "Round",
+      "x_size": "1.0000 mm",
+      "y_size": "1.0000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 4,
+      "shape": "Round",
+      "x_size": "3.0000 mm",
+      "y_size": "3.0000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 4,
+      "shape": "Slot",
+      "x_size": "0.6000 mm",
+      "y_size": "1.2000 mm",
+      "plated": true,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    }
+  ]
+}

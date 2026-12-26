@@ -1,0 +1,18 @@
+U-i2c.csv 10000 tr ns 1342 fast misses 16
+U-i2c.csv 3200 tr ns 430 fast misses 4
+U-i2c.csv 5000 tr ns 671 fast misses 12
+U-rail.csv 0.05 3.255 3.2979 0.0
+U-rail.csv 0.12 3.1922 3.2979 0.0
+U-rail.csv 0.25 3.0756 3.2979 0.0
+U-rail.csv 0.35 2.9858 3.2979 0.0
+U-uart.csv RX -1.0744 4.3891 7.56
+U-uart.csv TX -1.0508 4.3634 7.56
+V-i2c.csv 10000 tr ns 1343 fast misses 16
+V-i2c.csv 3200 tr ns 430 fast misses 4
+V-i2c.csv 5000 tr ns 672 fast misses 12
+V-rail.csv 0.05 3.2641 3.3022 0.0
+V-rail.csv 0.12 3.2139 3.3074 0.0
+V-rail.csv 0.25 3.1206 3.3171 0.0
+V-rail.csv 0.35 3.0489 3.3245 0.0
+V-uart.csv RX -1.273 4.5855 7.59
+V-uart.csv TX -1.3022 4.6153 7.59

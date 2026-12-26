@@ -1,0 +1,306 @@
+** Drc report for Robu-UW-2Design.kicad_pcb **
+** Created on 2026-12-23T14:38:12 **
+** Report includes: Errors, Warnings **
+
+** Found 96 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(101.8000 mm, 73.2500 mm): Footprint U_H1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(113.1900 mm, 72.7500 mm): Footprint U_J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(132.2000 mm, 101.7500 mm): Footprint U_H3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(101.8000 mm, 101.7500 mm): Footprint U_H4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(132.0000 mm, 95.0000 mm): Footprint U_BT1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(132.2000 mm, 73.2500 mm): Footprint U_H2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(107.4500 mm, 105.3500 mm): Footprint U_AE1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(115.5900 mm, 95.6000 mm): Footprint U_C18
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(119.4000 mm, 83.1500 mm): Footprint U_R11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(119.3000 mm, 81.3000 mm): Footprint U_TP4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(109.4000 mm, 86.4000 mm): Footprint U_R5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(117.3600 mm, 92.0900 mm): Footprint U_R2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(129.2500 mm, 88.0000 mm): Footprint U_JP1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(126.0000 mm, 99.0000 mm): Footprint U_U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(118.5000 mm, 95.0000 mm): Footprint U_D1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(121.5000 mm, 102.1600 mm): Footprint U_R1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(113.4200 mm, 81.1600 mm): Footprint U_R9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(120.6000 mm, 86.5500 mm): Footprint U_C3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(128.6000 mm, 108.6000 mm): Footprint U_J2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(105.5000 mm, 78.7000 mm): Footprint U_TP2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(110.9200 mm, 87.0700 mm): Footprint U_C17
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(112.4800 mm, 94.3300 mm): Footprint U_C19
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(105.6400 mm, 86.5900 mm): Footprint U_R6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(128.0000 mm, 102.9500 mm): Footprint U_R4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(115.6500 mm, 81.9500 mm): Footprint U_R10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(110.1000 mm, 98.8500 mm): Footprint U_C7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(101.1500 mm, 94.5000 mm): Footprint U_J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(106.6500 mm, 94.6000 mm): Footprint U_C13
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(119.0000 mm, 89.2000 mm): Footprint U_TP1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(103.7700 mm, 94.4000 mm): Footprint U_C16
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(123.0000 mm, 95.0000 mm): Footprint U_C1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(124.0000 mm, 81.1500 mm): Footprint U_U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(109.3000 mm, 95.9200 mm): Footprint U_L1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(112.9000 mm, 96.1600 mm): Footprint U_C8
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(117.2200 mm, 81.3000 mm): Footprint U_TP3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(108.3400 mm, 95.6900 mm): Footprint U_C9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(130.8500 mm, 85.4500 mm): Footprint U_SW1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(129.2000 mm, 102.9500 mm): Footprint U_R3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(110.8000 mm, 96.8600 mm): Footprint U_Y1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(129.0000 mm, 94.2000 mm): Footprint U_C2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(107.4500 mm, 95.7300 mm): Footprint U_L2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(121.0000 mm, 92.0000 mm): Footprint U_Q1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(105.2300 mm, 93.3700 mm): Footprint U_C10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(114.6000 mm, 88.8800 mm): Footprint U_R7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(106.6300 mm, 97.1600 mm): Footprint U_C14
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(112.9000 mm, 89.3000 mm): Footprint U_C15
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(108.8500 mm, 91.3500 mm): Footprint U_U4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(125.1000 mm, 103.3500 mm): Footprint U_D2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(103.7000 mm, 92.2100 mm): Footprint U_C11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(116.6000 mm, 76.0000 mm): Footprint U_C5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(123.7000 mm, 74.0000 mm): Footprint U_C6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(124.9000 mm, 86.5500 mm): Footprint U_C4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(107.4500 mm, 86.4500 mm): Footprint U_C12
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(141.1000 mm, 73.2500 mm): Footprint W_H1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(152.4900 mm, 72.7500 mm): Footprint W_J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(171.5000 mm, 101.7500 mm): Footprint W_H3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(141.1000 mm, 101.7500 mm): Footprint W_H4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(171.3000 mm, 95.0000 mm): Footprint W_BT1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(171.5000 mm, 73.2500 mm): Footprint W_H2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(146.7500 mm, 105.3500 mm): Footprint W_AE1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(154.8900 mm, 95.6000 mm): Footprint W_C18
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(152.6600 mm, 78.3500 mm): Footprint W_R11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(158.6000 mm, 81.3000 mm): Footprint W_TP4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(156.6600 mm, 92.0900 mm): Footprint W_R2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(168.5500 mm, 88.0000 mm): Footprint W_JP1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(165.3000 mm, 99.0000 mm): Footprint W_U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(157.8000 mm, 95.0000 mm): Footprint W_D1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(160.8000 mm, 102.1600 mm): Footprint W_R1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(152.7200 mm, 81.1600 mm): Footprint W_R9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(159.9000 mm, 86.5500 mm): Footprint W_C3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(167.9000 mm, 108.6000 mm): Footprint W_J2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(144.8000 mm, 78.7000 mm): Footprint W_TP2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(167.3000 mm, 102.9500 mm): Footprint W_R4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(154.9500 mm, 81.9500 mm): Footprint W_R10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(140.4500 mm, 94.5000 mm): Footprint W_J3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(145.9900 mm, 94.1400 mm): Footprint W_C13
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(153.6000 mm, 97.8500 mm): Footprint W_TP1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(162.3000 mm, 95.0000 mm): Footprint W_C1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(163.3000 mm, 81.1500 mm): Footprint W_U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(156.5200 mm, 81.3000 mm): Footprint W_TP3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(147.5850 mm, 95.7700 mm): Footprint W_C9
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(170.1500 mm, 85.4500 mm): Footprint W_SW1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(168.5000 mm, 102.9500 mm): Footprint W_R3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(150.6500 mm, 96.8500 mm): Footprint W_Y1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(168.3000 mm, 94.2000 mm): Footprint W_C2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(146.7500 mm, 95.7300 mm): Footprint W_L2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(160.3000 mm, 92.0000 mm): Footprint W_Q1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(144.6500 mm, 93.7300 mm): Footprint W_C10
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(145.9300 mm, 97.1600 mm): Footprint W_C14
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(147.9500 mm, 91.3500 mm): Footprint W_U4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(164.4000 mm, 103.3500 mm): Footprint W_D2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(146.3700 mm, 87.0500 mm): Footprint W_C11
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(155.9000 mm, 76.0000 mm): Footprint W_C5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(163.0000 mm, 74.0000 mm): Footprint W_C6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(164.2000 mm, 86.5500 mm): Footprint W_C4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Keychain'
+    Local override; warning
+    @(148.3500 mm, 87.0500 mm): Footprint W_C12
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

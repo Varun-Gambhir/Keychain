@@ -1,0 +1,8 @@
+W cell [(0.9699999999999995, 46), (1.41, 22), (1.42, 25)]
+Hood-Back-STEP-position.stl 0.5
+Hood-Front-STEP-position.stl 5.0
+W plate [(0.5699999999999996, 46), (1.01, 22), (1.02, 25)]
+Hood-Back-STEP-position.stl 0.25
+Hood-Front-STEP-position.stl 5.0
+U cell [(0.9699999999999995, 54), (1.41, 25), (1.42, 28)]
+U plate [(0.5699999999999996, 54), (1.01, 25), (1.02, 28)]

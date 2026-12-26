@@ -1,0 +1,63 @@
+F.Cu RF area 22.491 other 1222.309 overlap 0.45 distance 0.0
+B.Cu RF area 2.109 other 1171.572 overlap 0.0 distance 0.1118
+aligned feed edges board y=92.7995,92.9500 local port 22.7995 -> 22.9500
+F.Cu sheet boxes 299 cells 43428 area 277.94 mm2
+B.Cu sheet boxes 725 cells 38439 area 246.01 mm2
+port y 22.7995 -> 22.9500 gap 0.1505
+x 250 0.0799999999999983
+y 309 0.04999999999999716
+z 27 0.22199999999999998
+cells 1993992
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 250x309x27 --> 2.08575e+06 FDTD cells 
+FDTD timestep is: 8.74823e-14 s; Nyquist rate: 1394 timesteps @4.10003e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 19847 timesteps (1.73626e-09s)
+Max. number of timesteps: 26000 ( --> 1.31002 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+Create FDTD engine (compressed SSE + multi-threading)
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Setup time: 0.958792 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1392 || Speed:  630.8 MC/s (  302 TS/s) || Energy: ~0.00e+00 (- 0.00dB)
+[@        9s] Timestep:         2784 || Speed:  622.2 MC/s (  298 TS/s) || Energy: ~7.26e-21 (- 0.00dB)
+[@       13s] Timestep:         4176 || Speed:  623.4 MC/s (  299 TS/s) || Energy: ~7.67e-19 (- 0.00dB)
+[@       18s] Timestep:         5568 || Speed:  594.4 MC/s (  285 TS/s) || Energy: ~6.65e-18 (- 0.00dB)
+[@       23s] Timestep:         6960 || Speed:  605.2 MC/s (  290 TS/s) || Energy: ~3.52e-16 (- 0.00dB)
+[@       28s] Timestep:         8352 || Speed:  599.4 MC/s (  287 TS/s) || Energy: ~2.23e-15 (- 0.00dB)
+[@       33s] Timestep:         9744 || Speed:  576.5 MC/s (  276 TS/s) || Energy: ~8.53e-15 (- 0.00dB)
+[@       38s] Timestep:        11136 || Speed:  586.6 MC/s (  281 TS/s) || Energy: ~3.32e-14 (- 0.41dB)
+[@       43s] Timestep:        12528 || Speed:  589.6 MC/s (  283 TS/s) || Energy: ~5.74e-14 (- 0.00dB)
+[@       48s] Timestep:        13920 || Speed:  596.3 MC/s (  286 TS/s) || Energy: ~6.60e-14 (- 0.00dB)
+[@       52s] Timestep:        15312 || Speed:  618.2 MC/s (  296 TS/s) || Energy: ~5.48e-14 (- 0.81dB)
+[@       57s] Timestep:        16704 || Speed:  621.0 MC/s (  298 TS/s) || Energy: ~6.76e-14 (- 0.00dB)
+[@     1m02s] Timestep:        18096 || Speed:  621.3 MC/s (  298 TS/s) || Energy: ~3.66e-14 (- 2.69dB)
+[@     1m06s] Timestep:        19488 || Speed:  631.1 MC/s (  303 TS/s) || Energy: ~3.56e-14 (- 2.81dB)
+[@     1m11s] Timestep:        20880 || Speed:  619.0 MC/s (  297 TS/s) || Energy: ~3.39e-14 (- 3.03dB)
+[@     1m16s] Timestep:        22272 || Speed:  609.4 MC/s (  292 TS/s) || Energy: ~6.77e-15 (-10.02dB)
+[@     1m21s] Timestep:        23664 || Speed:  605.5 MC/s (  290 TS/s) || Energy: ~1.23e-14 (- 7.42dB)
+[@     1m26s] Timestep:        25056 || Speed:  568.1 MC/s (  272 TS/s) || Energy: ~1.04e-14 (- 8.15dB)
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -50dB was reached... 
+	You may want to choose a higher number of max. timesteps... 
+Time for 26000 iterations with 2.08575e+06 cells : 89.5013 sec
+Speed: 605.907 MCells/s 
+2787.0 -17.7974617379748 (39.5266765615102-4.878398549461089j)
+2400.0 -1.8710372737133514 (5.509306266326009-8.164677460871134j)
+2442.0 -2.5184395840536364 (7.270577168561372-4.957727109888637j)
+2484.0 -3.3159219955839676 (9.444866615388841-1.9663721380928318j)

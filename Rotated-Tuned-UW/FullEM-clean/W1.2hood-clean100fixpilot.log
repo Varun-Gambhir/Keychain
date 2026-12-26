@@ -1,0 +1,65 @@
+F.Cu RF area 22.491 other 1222.309 overlap 0.45 distance 0.0
+B.Cu RF area 2.109 other 1171.572 overlap 0.0 distance 0.1118
+aligned feed edges board y=92.7995,92.9500 local port 22.7995 -> 22.9500
+F.Cu sheet boxes 253 cells 28797 area 287.97 mm2 corner-trimmed 7
+B.Cu sheet boxes 634 cells 25473 area 254.73 mm2 corner-trimmed 16
+port y 22.7995 -> 22.9500 gap 0.1505
+x 210 0.09999999999999787
+y 260 0.09949999999999548
+z 27 0.22199999999999998
+cells 1407406
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 210x260x27 --> 1.4742e+06 FDTD cells 
+FDTD timestep is: 1.35985e-13 s; Nyquist rate: 896 timesteps @4.10364e+09 Hz
+Excitation signal length is: 12768 timesteps (1.73626e-09s)
+Max. number of timesteps: 26000 ( --> 2.03634 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.844139 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:          896 || Speed:  302.2 MC/s (  205 TS/s) || Energy: ~3.20e-21 (- 0.00dB)
+[@        9s] Timestep:         2016 || Speed:  344.3 MC/s (  234 TS/s) || Energy: ~3.59e-19 (- 0.00dB)
+[@       13s] Timestep:         3136 || Speed:  377.5 MC/s (  256 TS/s) || Energy: ~2.86e-18 (- 0.00dB)
+[@       17s] Timestep:         4256 || Speed:  378.3 MC/s (  257 TS/s) || Energy: ~1.66e-16 (- 0.00dB)
+[@       22s] Timestep:         5376 || Speed:  355.3 MC/s (  241 TS/s) || Energy: ~3.73e-15 (- 0.00dB)
+[@       26s] Timestep:         6384 || Speed:  366.1 MC/s (  248 TS/s) || Energy: ~1.55e-14 (- 0.40dB)
+[@       31s] Timestep:         7616 || Speed:  379.5 MC/s (  257 TS/s) || Energy: ~2.44e-14 (- 0.00dB)
+[@       35s] Timestep:         8736 || Speed:  369.7 MC/s (  251 TS/s) || Energy: ~2.83e-14 (- 0.00dB)
+[@       40s] Timestep:         9856 || Speed:  328.6 MC/s (  223 TS/s) || Energy: ~2.87e-14 (- 0.00dB)
+[@       45s] Timestep:        10976 || Speed:  374.1 MC/s (  254 TS/s) || Energy: ~2.30e-14 (- 0.96dB)
+[@       49s] Timestep:        12096 || Speed:  386.5 MC/s (  262 TS/s) || Energy: ~1.36e-14 (- 3.24dB)
+[@       54s] Timestep:        13216 || Speed:  355.5 MC/s (  241 TS/s) || Energy: ~1.35e-14 (- 3.28dB)
+[@       58s] Timestep:        14336 || Speed:  379.7 MC/s (  258 TS/s) || Energy: ~2.64e-15 (-10.37dB)
+[@     1m03s] Timestep:        15456 || Speed:  336.6 MC/s (  228 TS/s) || Energy: ~2.60e-15 (-10.43dB)
+[@     1m08s] Timestep:        16576 || Speed:  363.2 MC/s (  246 TS/s) || Energy: ~2.90e-15 (- 9.96dB)
+[@     1m12s] Timestep:        17696 || Speed:  352.1 MC/s (  239 TS/s) || Energy: ~2.39e-15 (-10.79dB)
+[@     1m17s] Timestep:        18816 || Speed:  379.7 MC/s (  258 TS/s) || Energy: ~1.47e-15 (-12.91dB)
+[@     1m21s] Timestep:        19936 || Speed:  387.6 MC/s (  263 TS/s) || Energy: ~6.67e-16 (-16.34dB)
+[@     1m25s] Timestep:        21056 || Speed:  383.0 MC/s (  260 TS/s) || Energy: ~2.88e-16 (-20.00dB)
+[@     1m30s] Timestep:        22176 || Speed:  374.1 MC/s (  254 TS/s) || Energy: ~2.44e-16 (-20.70dB)
+[@     1m34s] Timestep:        23296 || Speed:  405.3 MC/s (  275 TS/s) || Energy: ~2.82e-16 (-20.08dB)
+[@     1m38s] Timestep:        25088 || Speed:  630.8 MC/s (  428 TS/s) || Energy: ~9.26e-17 (-24.92dB)
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -50dB was reached... 
+	You may want to choose a higher number of max. timesteps... 
+Time for 26000 iterations with 1.4742e+06 cells : 100.4 sec
+Speed: 381.766 MCells/s 
+2765.0 -32.40274924146763 (47.839037799721766-0.9141240390771828j)
+2400.0 -1.2227877628463464 (3.6611076338142934-10.216005702782262j)
+2442.0 -1.4203613342599042 (4.150836104447228-6.61084067440875j)
+2484.0 -1.796608559582161 (5.168597434501916-2.762665016502082j)

@@ -1,0 +1,70 @@
+KEYCHAIN FIXED-BOM REVIEW — INTEGRITY AUDIT (Rev U ESP32-H2FH4S; Rev W CH592F)
+Generated 2026-12-26T12:47:15
+
+TOOLCHAIN
+  KiCad CLI   10.0.8
+  ngspice     ** ngspice-47 : Circuit level simulation program
+  Python      3.12.14  /  numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2, shapely 2.2.0, sexpdata 1.0.2, gerbonara 1.6.3
+  PASS  Open-source toolchain present — KiCad CLI, ngspice, openEMS Python stack
+
+INPUT FINGERPRINTS (SHA-256)
+  88c2aae28d7c24c7  RevU/Keychain.kicad_pcb
+  a9f0adb6d4f42b38  RevU/Keychain.kicad_sch
+  6a6f4a510fc47e00  RevU/RevU-BOM.csv
+  410fff23cf03c1df  RevU/RevU-placement.csv
+  29a37ca3aa806cc0  RevU/Keychain-RevU-Gerbers.zip
+  170857a3143fdb60  RevW/Keychain.kicad_pcb
+  3a422f34b12720bf  RevW/Keychain.kicad_sch
+  93bade92f94702df  RevW/RevW-BOM.csv
+  d6e45925454e5632  RevW/RevW-placement.csv
+  ee68669ab44da6b4  RevW/Keychain-RevW-Gerbers.zip
+  8210dc025492a61f  RevW/Keychain-RevW-Stencil.zip
+  170857a3143fdb60  Keychain.kicad_pcb
+  3a422f34b12720bf  Keychain.kicad_sch
+  74b3c80ce81498d9  Keychain-RevW-Gerbers.zip
+  8210dc025492a61f  Keychain-RevW-Stencil.zip
+
+==============================================================================
+REV U  —  ESP32-H2FH4S
+==============================================================================
+  PASS  Mechanical anchors — 10 footprints match mechanical-anchors.json
+  PASS  Connector / regulator / crystal / protection pin order — J1 J3 BT1 SW1 Y1 D2 U2
+  PASS  U4 pin mapping — 21 connected pads verified; 12 unconnected GPIO/NC pads
+  PASS  Placement CSV — 48 entries match PCB value, package, position, rotation and side; AOI/mechanical-only omitted: AE1 H1–H4
+  PASS  BOM consistency — 26 rows; 49 populated refs; known exclusions (AE1, J3, TP1–TP4; case/plate non-PCB items)
+  PASS  Schematic ↔ PCB parity — 49 schematic symbols match PCB value and footprint (PCB-only mechanical holes H1–H4)
+  PASS  DRC / ERC (fresh KiCad 10.0.8) — 0 DRC violations, 0 unconnected, 0 footprint errors, 0 ERC
+         KiCad ignored-check categories: Footprint has no courtyard defined; Track endpoint not centered on via; Tuning profile track geometries; Footprint doesn't match symbol's footprint filters; Footprint component type doesn't match footprint pads; Global label only appears once in the schematic; Four connection points are joined together; SPICE model issue; Assigned footprint doesn't match footprint filters
+  PASS  Via-in/under-pad containment — 5 drilled via hits: AE1 pad 2 + four under U4 exposed pad
+  PASS  Gerber ZIP integrity — 10 members identical to Gerbers-RevU/; drill records: 108 PTH + 4 NPTH
+  PASS  Fresh fabrication export reproducible — gerbers + drill regenerated from PCB match archive modulo timestamps
+  PASS  Stencil ZIP integrity — 2 members identical to Stencil-RevU/: Keychain-B_Paste.gbp, Keychain-Edge_Cuts.gm1
+  PASS  Stencil archive reproducible — fresh export matches Stencil-RevU modulo timestamps
+
+==============================================================================
+REV W  —  CH592F
+==============================================================================
+  PASS  Mechanical anchors — 10 footprints match mechanical-anchors.json
+  PASS  Connector / regulator / crystal / protection pin order — J1 J3 BT1 SW1 Y1 D2 U2
+  PASS  U4 pin mapping — 16 connected pads verified; 13 unconnected GPIO/NC pads
+  PASS  Placement CSV — 38 entries match PCB value, package, position, rotation and side; AOI/mechanical-only omitted: AE1 H1–H4
+  PASS  BOM consistency — 24 rows; 37 populated refs, 2 DNP refs; known exclusions (AE1, J3, TP1–TP4; case/plate non-PCB items)
+  PASS  Schematic ↔ PCB parity — 39 schematic symbols match PCB value and footprint (PCB-only mechanical holes H1–H4)
+  PASS  DRC / ERC (fresh KiCad 10.0.8) — 0 DRC violations, 0 unconnected, 0 footprint errors, 0 ERC
+         KiCad ignored-check categories: Footprint has no courtyard defined; Track endpoint not centered on via; Tuning profile track geometries; Footprint doesn't match symbol's footprint filters; Footprint component type doesn't match footprint pads; Global label only appears once in the schematic; Four connection points are joined together; SPICE model issue; Assigned footprint doesn't match footprint filters
+  PASS  Via-in/under-pad containment — 5 drilled via hits: AE1 pad 2 + four under U4 exposed pad
+  PASS  Gerber ZIP integrity — 10 members identical to Gerbers-RevW/; drill records: 94 PTH + 4 NPTH
+  PASS  Fresh fabrication export reproducible — gerbers + drill regenerated from PCB match archive modulo timestamps
+  PASS  Stencil ZIP integrity — 2 members identical to Stencil-RevW/: Keychain-B_Paste.gbp, Keychain-Edge_Cuts.gm1
+  PASS  Stencil aperture omission verified — B.Paste equals fresh KiCad export minus exactly the four C13/C14 flashes
+
+==============================================================================
+ROOT PROJECT ↔ REV W IDENTITY AND DOCUMENTATION
+==============================================================================
+  PASS  Root project/design/fab files identical to Rev W — Keychain.kicad_pcb, Keychain.kicad_sch, RevW-BOM.csv, RevW-placement.csv, stencil ZIP
+  PASS  Root Gerber ZIP content matches Rev W archive — byte comparison differs only in creation timestamps
+  PASS  Rev W crystal documented and consistent — README, BOM, schematic and PCB all specify YSX321SL 32 MHz 12 pF
+  PASS  Rev W RF population consistent — L2 = 0R; C13/C14 = DNP in README, BOM, schematic, PCB, placement and stencil
+  PASS  Root README.md consistent with root project files (Rev W) — Rev W title, YSX321SL 32 MHz 12 pF crystal, RevW-BOM.csv/RevW-placement.csv, APL502030 cell
+
+TOTAL: 30 passed checks, 0 warning(s)

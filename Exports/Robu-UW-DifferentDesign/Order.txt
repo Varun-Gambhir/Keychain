@@ -1,0 +1,14 @@
+Robu PCB order: 2 different designs in one combined Gerber set.
+
+Upload: Keychain-UW-2Design-Gerbers.zip
+PCB Specifications: Different Design = 2 (max 4)
+Delivery Format: Panel by Robu (or Single PCB if Robu routes and separates)
+Layers: 2, FR4, 1.2 mm finished, 1 oz copper
+Combined outline: 76.1 x 41.0 mm, two 36.8 x 41.0 mm board outlines
+Spacing between board outlines: 2.5 mm
+Outlines: two separate closed loops, no mouse bites or V-cut lines
+Filled/copper-capped exposed-pad vias under U4 required on both designs.
+
+Design U: U-y330 stub trim (1.04 mm), L2 = 1.5 pF 0402 C0G series, C13/C14 DNP.
+Design W: Rev W, L2 = 0 ohm link, C13/C14 DNP (accepted stock build).
+Prototype only; bench VNA validation required before production sign-off.

@@ -1,0 +1,7 @@
+Case,Resonance_MHz,Worst_BLE_dB,Peak_depth_dB
+Original in shell,2302.0,-2.973,-31.378
+0.80 mm trim,2451.0,-12.318,-43.972
+Final dense,2430.0,-12.06,-44.907
+Final ultra,2434.0,-12.738,-49.865
+Dk 4.0,2468.0,-10.089,-40.672
+Dk 4.6,2372.0,-6.264,-27.926

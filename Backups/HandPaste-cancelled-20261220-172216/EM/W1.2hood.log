@@ -1,0 +1,78 @@
+F.Cu 128 (103.245, 87.47, 131.29, 110.0) 1241.1102343517737
+RF islands 1 port [ True  True  True  True  True  True  True  True  True]
+B.Cu 360 (103.275, 87.16000000000001, 108.89999999999999, 88.02) 1196.8878671187238
+RF islands 1 port [ True  True  True  True False  True  True  True  True]
+94
+x 212 0.19999999999999574
+y 237 0.19999999999999574
+z 38 0.22199999999999998
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 212x237x38 --> 1.90927e+06 FDTD cells 
+FDTD timestep is: 3.26692e-13 s; Nyquist rate: 373 timesteps @4.10321e+09 Hz
+Excitation signal length is: 5315 timesteps (1.73637e-09s)
+Max. number of timesteps: 52000 ( --> 9.78363 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Setup time: 1.33301 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1023 || Speed:  443.8 MC/s (  232 TS/s) || Energy: ~2.47e-20 (- 0.00dB)
+[@        9s] Timestep:         2046 || Speed:  420.5 MC/s (  220 TS/s) || Energy: ~4.33e-17 (- 0.00dB)
+[@       13s] Timestep:         3069 || Speed:  454.3 MC/s (  238 TS/s) || Energy: ~1.57e-15 (- 0.00dB)
+[@       17s] Timestep:         4092 || Speed:  462.3 MC/s (  242 TS/s) || Energy: ~1.90e-15 (- 1.78dB)
+[@       21s] Timestep:         5115 || Speed:  463.5 MC/s (  243 TS/s) || Energy: ~1.79e-15 (- 2.06dB)
+[@       25s] Timestep:         5952 || Speed:  382.6 MC/s (  200 TS/s) || Energy: ~1.54e-15 (- 2.70dB)
+[@       30s] Timestep:         6975 || Speed:  466.3 MC/s (  244 TS/s) || Energy: ~8.77e-16 (- 5.15dB)
+[@       34s] Timestep:         7998 || Speed:  463.8 MC/s (  243 TS/s) || Energy: ~2.37e-16 (-10.84dB)
+[@       38s] Timestep:         8928 || Speed:  433.4 MC/s (  227 TS/s) || Energy: ~2.03e-16 (-11.51dB)
+[@       42s] Timestep:         9951 || Speed:  464.3 MC/s (  243 TS/s) || Energy: ~9.27e-17 (-14.91dB)
+[@       46s] Timestep:        10974 || Speed:  453.2 MC/s (  237 TS/s) || Energy: ~6.40e-17 (-16.52dB)
+[@       51s] Timestep:        11997 || Speed:  451.5 MC/s (  236 TS/s) || Energy: ~3.04e-17 (-19.75dB)
+[@       55s] Timestep:        12682 || Speed:  316.2 MC/s (  166 TS/s) || Energy: ~2.47e-17 (-20.65dB)
+[@       59s] Timestep:        13299 || Speed:  271.4 MC/s (  142 TS/s) || Energy: ~2.93e-17 (-19.92dB)
+[@     1m04s] Timestep:        14136 || Speed:  370.8 MC/s (  194 TS/s) || Energy: ~2.04e-17 (-21.49dB)
+[@     1m08s] Timestep:        15159 || Speed:  450.8 MC/s (  236 TS/s) || Energy: ~1.49e-17 (-22.84dB)
+[@     1m12s] Timestep:        16182 || Speed:  474.5 MC/s (  249 TS/s) || Energy: ~9.59e-18 (-24.77dB)
+[@     1m16s] Timestep:        17205 || Speed:  476.3 MC/s (  249 TS/s) || Energy: ~7.18e-18 (-26.02dB)
+[@     1m20s] Timestep:        18228 || Speed:  473.5 MC/s (  248 TS/s) || Energy: ~6.85e-18 (-26.22dB)
+[@     1m24s] Timestep:        19251 || Speed:  471.8 MC/s (  247 TS/s) || Energy: ~3.36e-18 (-29.32dB)
+[@     1m29s] Timestep:        20181 || Speed:  411.6 MC/s (  216 TS/s) || Energy: ~2.54e-18 (-30.54dB)
+[@     1m33s] Timestep:        21204 || Speed:  451.9 MC/s (  237 TS/s) || Energy: ~3.16e-18 (-29.59dB)
+[@     1m37s] Timestep:        22227 || Speed:  445.0 MC/s (  233 TS/s) || Energy: ~1.93e-18 (-31.72dB)
+[@     1m41s] Timestep:        23157 || Speed:  440.5 MC/s (  231 TS/s) || Energy: ~1.63e-18 (-32.46dB)
+[@     1m46s] Timestep:        24180 || Speed:  446.4 MC/s (  234 TS/s) || Energy: ~1.10e-18 (-34.17dB)
+[@     1m50s] Timestep:        25203 || Speed:  447.8 MC/s (  235 TS/s) || Energy: ~1.31e-18 (-33.41dB)
+run.sh: line 5: 68823 Terminated: 15          "$E/env/bin/python" -u model.py "$@"

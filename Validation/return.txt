@@ -1,0 +1,17 @@
+U ANT mm 31.71 plane 47.4% longest local gap 4.18 mm
+U RF mm 2.15 plane 0.0% longest local gap 0.95 mm
+U TX mm 8.16 plane 86.7% longest local gap 0.79 mm
+U RX mm 8.43 plane 85.3% longest local gap 1.04 mm
+U SCL mm 24.91 plane 90.2% longest local gap 1.02 mm
+U SDA mm 18.91 plane 88.2% longest local gap 1.00 mm
+U XT mm 3.22 plane 100.0% longest local gap 0.00 mm
+U XN mm 4.70 plane 57.1% longest local gap 0.62 mm
+U XP mm 2.36 plane 63.5% longest local gap 0.62 mm
+V ANT mm 31.71 plane 55.8% longest local gap 2.84 mm
+V RF mm 2.23 plane 0.0% longest local gap 1.63 mm
+V TX mm 11.13 plane 86.6% longest local gap 1.04 mm
+V RX mm 10.81 plane 85.8% longest local gap 1.04 mm
+V SCL mm 19.62 plane 75.2% longest local gap 0.99 mm
+V SDA mm 19.40 plane 75.2% longest local gap 1.00 mm
+V XT mm 5.10 plane 100.0% longest local gap 0.00 mm
+V XN mm 4.71 plane 100.0% longest local gap 0.00 mm

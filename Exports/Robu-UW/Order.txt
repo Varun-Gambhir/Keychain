@@ -1,0 +1,6 @@
+Customer panel with 2 different designs, one Rev U and one Rev W per panel.
+5 panels yield five units of each design. Supply joined for separation before assembly.
+73.6 × 41 mm overall. 2 layers FR4, 1.2 mm finished, 1 oz copper.
+Route only the outer profile in Robu-UW-Edge_Cuts.gm1.
+One straight double-sided V-score in Robu-UW-V-CUT.gbr running the full 41 mm length, 36.8 mm from the left edge. No routing gap.
+Please confirm the panel dimensions, score clearance (0.50 mm copper each side), 0.25 mm plated via drills, and filled copper-capped vias under U4 on each PCB before production.

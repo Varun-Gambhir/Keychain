@@ -1,0 +1,6 @@
+min bounding clearance (0.355, (16.75, 1.5)) possible overlaps []
+min bounding clearance (0.075, (41.2, 18.5)) possible overlaps []
+11.9 62.85 4 4 0.165
+48.7 63.05 4 4 0.165
+11.9 21.85 4 4 0.165
+48.7 22.05 4 4 0.165

@@ -1,0 +1,73 @@
+{
+  "J1": [
+    "Keychain:OLED4",
+    [
+      113.19,
+      72.75
+    ]
+  ],
+  "J2": [
+    "Keychain:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal",
+    [
+      110,
+      108.6,
+      180
+    ]
+  ],
+  "J3": [
+    "Keychain:UART_1x04_P2.54_THT",
+    [
+      106.2,
+      99
+    ]
+  ],
+  "H1": [
+    "Keychain:Hole3",
+    [
+      101.8,
+      73.25
+    ]
+  ],
+  "H2": [
+    "Keychain:Hole3",
+    [
+      132.2,
+      73.25
+    ]
+  ],
+  "H3": [
+    "Keychain:Hole3",
+    [
+      132.2,
+      101.75
+    ]
+  ],
+  "H4": [
+    "Keychain:Hole3",
+    [
+      101.8,
+      101.75
+    ]
+  ],
+  "SW1": [
+    "Keychain:TSC017A07026A",
+    [
+      130.85,
+      85.45
+    ]
+  ],
+  "BT1": [
+    "Keychain:Wire2",
+    [
+      132,
+      95
+    ]
+  ],
+  "JP1": [
+    "Keychain:Header2",
+    [
+      129.25,
+      88
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+Item,Package or specification,Rev Q qty,Rev R qty,One of each qty,Q references,R references,Q notes,R notes
+Espressif ESP32-C3FH4,"QFN32 5x5 mm, 0.5 mm pitch, exposed pad",1,0,1,U4,,4 MB in package. No separate flash,
+TP4056,ESOP-8 grounded exposed pad,1,1,2,U1,U1,Check thermal land dimensions,Check thermal land dimensions
+AP2112K-3.3,SOT-23-5,1,1,2,U2,U2,3.3 V regulator,3.3 V regulator
+10 kohm,0402,5,3,8,R11 | R7 R8 R9 R10,R11 | R9 R10,GPIO3 pull-up,PA4 active-low wake | Software I2C pull-ups
+Nexperia PESD5V0S1BA,SOD323,1,1,2,D2,D2,Bidirectional VBUS ESD protection,Bidirectional VBUS ESD protection
+AO3401A,SOT-23 P-MOSFET,1,1,2,Q1,Q1,Power path,Power path
+B5819W,SOD-123 Schottky,1,1,2,D1,D1,USB supply path,USB supply path
+GCT USB4125-GF-A,6-contact USB-C power only,1,1,2,J2,J2,1 mm shell stakes,1 mm shell stakes
+2.4 GHz meandered inverted-F antenna,Printed on PCB,0,0,0,AE1,AE1,No external antenna or connector,No external antenna or connector
+40 MHz crystal,"3225 4-pad, 10 pF load, +/-10 ppm",1,0,1,Y1,,Check frequency on assembled PCB,
+SH1106 OLED module,"1.3 inch 128x64 3.3 V I2C, 35.4x33.5 mm",1,1,2,J1,J1,GND VCC SCL SDA,GND VCC SCL SDA
+Protected 1S LiPo,"Protected 1S LiPo 20 x 20 x 5 mm, 4.2 V charge",1,1,2,BT1,BT1,"Verify capacity, current limits and R1 before assembly","Verify capacity, current limits and R1 before assembly"
+RUN header,"1x2, 2.54 mm pitch, 0.64 mm square",1,1,2,JP1,JP1,Low profile posts. Separate removable shunt,Low profile posts. Separate removable shunt
+BZCN TSC017A07026A,Right angle through hole 7 mm grounded tab,1,1,2,SW1,SW1,Normally open to ground,Normally open to ground
+10 kohm 1%,0805,1,1,2,R1,R1,,
+10 kohm,0603,1,1,2,R2,R2,,
+5.1 kohm 1%,0402,2,2,4,R3 R4,R3 R4,,
+UART programming holes,1x4 2.54 mm pitch 1 mm PTH,0,0,0,J3,J3,Leave empty after flashing,GND TX RX PB22. Leave empty after programming
+10 uF 10 V,0805 X5R/X7R,6,5,11,C1 C2 C3 C4 C6 C16,C1 C2 C3 C4 C6,,
+100 nF,0402 X5R/X7R 10 V suggested,6,3,9,C5 C9 C10 C11 C15 C18,C5 C10 C18,,
+15 pF,0402 C0G,2,0,2,C7 C8,,Initial tuning value,
+1 uF,0402 X5R/X7R 10 V suggested,2,2,4,C12 C17,C11 C12,,
+1.5 pF,0201 C0G RF,2,0,2,C13 C14,,Initial tuning value,
+24 nH,0402 high Q,1,0,1,L1,,Initial tuning value,
+2.4 nH,0201 high Q RF,1,0,1,L2,,Initial tuning value,
+2 nH,0603 rated at least 500 mA,1,0,1,L3,,,
+Rev Q carrier,"36.8 x 41 mm, 2 layers, 1.2 mm",1,0,1,PCB,,"Check stackup, impedance and filled vias before fabrication",
+2.54 mm removable shunt,"Low profile, 4.45 mm nominal body height",1,1,2,JP1 accessory,JP1 accessory,Check pin engagement,Check pin engagement
+OLED header pins,"2.54 mm pitch, 0.64 mm square, 5.55 mm nominal length",4,4,8,J1 pins,J1 pins,If not supplied. Verify 2 mm PCB gap,If not supplied. Verify 2 mm PCB gap
+Smooth rigid insulating plate,26 x 21.6 x 0.30 mm,1,1,2,BT1 accessory,BT1 accessory,USB edge relief 10.8 x 0.60 mm and four 1.6 mm corner chamfers plus 6 x 1.25 mm JP1 relief per Insulator-N.step. Independently supported,USB edge relief 10.8 x 0.60 mm and four 1.6 mm corner chamfers plus 6 x 1.25 mm JP1 relief per Insulator-N.step. Independently supported
+Mounting sets,"M2 screws, insulating washers, 2 mm insulated spacers",4,4,8,H1 H2 H3 H4,H1 H2 H3 H4,Select lengths for revised enclosure,Select lengths for revised enclosure
+Pocket Case 4,Rev N orange cap,1,1,2,Case,Case,Use Print folder,Use Print folder
+PCB test pads,EN GND SCL/BOOT(GPIO9) GND,0,0,0,TP1 TP2 TP3 TP4,,No components required,
+WCH CH592F,QFN28 4x4 mm 0.4 mm pitch 2.7 mm EP,0,1,1,,U4,,LDO mode only. Ground pin 0
+32 MHz crystal,"3225 4-pad, 10 pF load, +/-10 ppm",0,1,1,,Y1,,Verify internal capacitance trim and oscillator startup
+470 nF,0402 X5R/X7R,0,1,1,,C9,,VINTA bypass
+DNP,0201 C0G RF,0,0,0,,C13 C14,,Optional shunt matching positions. Leave both open
+0 ohm jumper,0201 resistor,0,1,1,,L2,,Fit for direct feed. Tune on hardware
+Rev R carrier,"36.8 x 41 mm, 2 layers, 1.2 mm",0,1,1,,PCB,,"Check stackup, impedance and filled vias before fabrication"
+PCB test pads,RST GND SCL GND,0,0,0,,TP1 TP2 TP3 TP4,,No components required

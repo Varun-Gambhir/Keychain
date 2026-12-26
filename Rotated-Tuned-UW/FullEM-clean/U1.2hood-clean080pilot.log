@@ -1,0 +1,64 @@
+F.Cu RF area 23.536 other 1207.035 overlap 0.45 distance 0.0
+B.Cu RF area 2.011 other 1134.217 overlap 0.0 distance 0.1118
+aligned feed edges board y=92.7888,92.9500 local port 22.7888 -> 22.9500
+F.Cu sheet boxes 483 cells 43375 area 277.60 mm2
+B.Cu sheet boxes 760 cells 38166 area 244.26 mm2
+port y 22.7888 -> 22.9500 gap 0.1612
+x 250 0.0799999999999983
+y 310 0.05000000000001137
+z 27 0.22199999999999998
+cells 2000466
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 250x310x27 --> 2.0925e+06 FDTD cells 
+FDTD timestep is: 8.36473e-14 s; Nyquist rate: 1457 timesteps @4.10259e+09 Hz
+openEMS::SetupFDTD: Warning, the timestep seems to be very small --> long simulation. Check your mesh!?
+Excitation signal length is: 20757 timesteps (1.73627e-09s)
+Max. number of timesteps: 26000 ( --> 1.25259 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+Create FDTD engine (compressed SSE + multi-threading)
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Setup time: 1.01064 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1092 || Speed:  543.8 MC/s (  260 TS/s) || Energy: ~0.00e+00 (- 0.00dB)
+[@        9s] Timestep:         2548 || Speed:  615.9 MC/s (  294 TS/s) || Energy: ~1.02e-20 (- 0.00dB)
+[@       13s] Timestep:         3640 || Speed:  555.5 MC/s (  265 TS/s) || Energy: ~1.04e-18 (- 0.00dB)
+[@       18s] Timestep:         5096 || Speed:  601.6 MC/s (  288 TS/s) || Energy: ~4.34e-18 (- 0.00dB)
+[@       23s] Timestep:         6552 || Speed:  616.9 MC/s (  295 TS/s) || Energy: ~5.35e-16 (- 0.00dB)
+[@       28s] Timestep:         8008 || Speed:  624.7 MC/s (  299 TS/s) || Energy: ~1.39e-15 (- 0.00dB)
+[@       33s] Timestep:         9464 || Speed:  601.5 MC/s (  287 TS/s) || Energy: ~1.14e-14 (- 0.00dB)
+[@       38s] Timestep:        10920 || Speed:  595.0 MC/s (  284 TS/s) || Energy: ~2.62e-14 (- 0.00dB)
+[@       43s] Timestep:        12376 || Speed:  616.4 MC/s (  295 TS/s) || Energy: ~4.60e-14 (- 0.00dB)
+[@       48s] Timestep:        13832 || Speed:  625.5 MC/s (  299 TS/s) || Energy: ~3.48e-14 (- 1.21dB)
+[@       52s] Timestep:        14924 || Speed:  569.1 MC/s (  272 TS/s) || Energy: ~3.18e-14 (- 1.61dB)
+[@       56s] Timestep:        16027 || Speed:  573.2 MC/s (  274 TS/s) || Energy: ~7.16e-14 (- 0.00dB)
+[@     1m01s] Timestep:        17472 || Speed:  594.1 MC/s (  284 TS/s) || Energy: ~1.75e-14 (- 6.12dB)
+[@     1m06s] Timestep:        18928 || Speed:  595.6 MC/s (  285 TS/s) || Energy: ~4.02e-14 (- 2.51dB)
+[@     1m11s] Timestep:        20384 || Speed:  572.2 MC/s (  273 TS/s) || Energy: ~3.48e-14 (- 3.13dB)
+[@     1m16s] Timestep:        21840 || Speed:  601.8 MC/s (  288 TS/s) || Energy: ~2.06e-14 (- 5.42dB)
+[@     1m21s] Timestep:        23296 || Speed:  619.3 MC/s (  296 TS/s) || Energy: ~1.70e-14 (- 6.24dB)
+[@     1m26s] Timestep:        24752 || Speed:  616.7 MC/s (  295 TS/s) || Energy: ~2.11e-14 (- 5.30dB)
+[@     1m30s] Timestep:        26000 || Speed:  614.8 MC/s (  294 TS/s) || Energy: ~1.02e-14 (- 8.45dB)
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -50dB was reached... 
+	You may want to choose a higher number of max. timesteps... 
+Time for 26000 iterations with 2.0925e+06 cells : 90.8854 sec
+Speed: 598.611 MCells/s 
+1753.0 -13.380167050976246 (35.45746053478804+11.393582230183558j)
+2400.0 -0.4450505566472612 (2.5518226450566432+49.78097162417195j)
+2442.0 -0.9865638347919713 (6.702757678936771+58.152039286106266j)
+2484.0 -1.6821168736762622 (14.019904993291306+68.067106304793j)

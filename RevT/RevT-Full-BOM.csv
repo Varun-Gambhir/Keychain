@@ -1,0 +1,33 @@
+Qty per build,References,Part or value,Package or specification,Notes
+1,U4,WCH CH592F,QFN28 4x4 mm 0.4 mm pitch 2.7 mm EP,LDO mode only. Ground pin 0
+1,U1,TP4056,ESOP-8 grounded exposed pad,Check thermal land dimensions
+1,U2,AP2112K-3.3,SOT-23-5,3.3 V regulator
+1,R11,10 kohm,0603,PA4 active-low wake
+1,D2,Nexperia PESD5V0S1BA,SOD323,Bidirectional VBUS ESD protection
+1,Q1,AO3401A,SOT-23 P-MOSFET,Power path
+1,D1,B5819W,SOD-123 Schottky,USB supply path
+1,J2,GCT USB4125-GF-A,6-contact USB-C power only,1 mm shell stakes
+0,AE1,2.4 GHz meandered inverted-F antenna,Printed on PCB,No external antenna or connector
+1,Y1,32 MHz crystal,"3225 4-pad, 10 pF load, +/-10 ppm",Verify internal capacitance trim and oscillator startup
+1,J1,SH1106 OLED module,"1.3 inch 128x64 3.3 V I2C, 35.4x33.5 mm",GND VCC SCL SDA
+1,BT1,Protected 1S LiPo,"Protected 1S LiPo 20 x 20 x 5 mm, 4.2 V charge","Verify capacity, current limits and R1 before assembly"
+1,JP1,RUN header,"1x2, 2.54 mm pitch, 0.64 mm square",Low profile posts. Separate removable shunt
+1,SW1,BZCN TSC017A07026A,Right angle through hole 7 mm grounded tab,Normally open to ground
+1,R1,10 kohm 1%,0805,
+1,R2,10 kohm,0603,
+2,R3 R4,5.1 kohm 1%,0603,
+0,J3,UART programming holes,1x4 2.54 mm pitch 1 mm PTH,GND TX RX PB22. Leave empty after programming
+2,R9 R10,10 kohm,0603,Software I2C pull-ups
+5,C1 C2 C3 C4 C6,10 uF 10 V,0805 X5R/X7R,
+1,C9,470 nF,0603 X5R/X7R,VINTA bypass
+3,C5 C10 C18,100 nF,0603 X5R/X7R 10 V suggested,
+2,C11 C12,1 uF,0603 X5R/X7R 10 V suggested,
+0,C13 C14,DNP,0402 C0G RF,Optional shunt matching positions. Leave both open
+1,L2,0 ohm jumper,0402 resistor,Fit for direct feed. Tune on hardware
+1,PCB,Rev T carrier,"36.8 x 41 mm, 2 layers, 1.2 mm","Check stackup, impedance and filled vias before fabrication"
+1,JP1 accessory,2.54 mm removable shunt,"Low profile, 4.45 mm nominal body height",Check pin engagement
+4,J1 pins,OLED header pins,"2.54 mm pitch, 0.64 mm square, 5.55 mm nominal length",If not supplied. Verify 2 mm PCB gap
+1,BT1 accessory,Smooth rigid insulating plate,26 x 21.6 x 0.30 mm,USB edge relief 10.8 x 0.60 mm and four 1.6 mm corner chamfers plus 6 x 1.25 mm JP1 relief per Insulator-N.step. Independently supported
+4,H1 H2 H3 H4,Mounting sets,"M2 screws, insulating washers, 2 mm insulated spacers",Select lengths for revised enclosure
+1,Case,Pocket Case 4,Rev N orange cap,Use Print folder
+0,TP1 TP2 TP3 TP4,PCB test pads,RST GND SCL GND,No components required

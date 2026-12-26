@@ -1,0 +1,13 @@
+B_Cu.gbl 4800 0 0
+clearance 0.5004999999999953
+horizontal 0.5005000000000024
+B_Mask.gbs 3676 0 0
+F_Cu.gtl 630 0 0
+clearance 0.5004999999999953
+horizontal 0.5005000000000024
+F_Mask.gts 92 0 0
+NPTH.drl 16 0 0
+PTH.drl 404 0 0
+b_silkscreen.gbo 1726 4 4
+[('Line', True, 18.0826, 31.3579, 18.2507, 31.5641)] [('Line', True, 18.0826, 31.3579, 18.2507, 31.564)]
+f_silkscreen.gto 0 0 0

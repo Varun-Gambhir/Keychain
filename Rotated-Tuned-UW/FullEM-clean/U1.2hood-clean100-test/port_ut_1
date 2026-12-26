@@ -1,0 +1,6 @@
+% time-domain voltage integration by openEMS 6890c3a @Tue Dec 22 19:00:29 2026
+% start-coordinates: (0.00815,0.0226,-0.00111) m -> [53,56,10]
+% stop-coordinates: (0.00815,0.023,-0.00111) m -> [53,60,10]
+% t/s	voltage
+0	-0
+3.04773435147e-11	3.47355744168e-08

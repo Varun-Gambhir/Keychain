@@ -1,0 +1,174 @@
+{
+  "checks": [
+    {
+      "name": "Open-source toolchain present",
+      "status": "PASS",
+      "detail": "KiCad CLI, ngspice, openEMS Python stack"
+    },
+    {
+      "name": "Mechanical anchors",
+      "status": "PASS",
+      "detail": "10 footprints match mechanical-anchors.json"
+    },
+    {
+      "name": "Connector / regulator / crystal / protection pin order",
+      "status": "PASS",
+      "detail": "J1 J3 BT1 SW1 Y1 D2 U2"
+    },
+    {
+      "name": "U4 pin mapping",
+      "status": "PASS",
+      "detail": "21 connected pads verified; 12 unconnected GPIO/NC pads"
+    },
+    {
+      "name": "Placement CSV",
+      "status": "PASS",
+      "detail": "48 entries match PCB value, package, position, rotation and side; AOI/mechanical-only omitted: AE1 H1\u2013H4"
+    },
+    {
+      "name": "BOM consistency",
+      "status": "PASS",
+      "detail": "26 rows; 49 populated refs; known exclusions (AE1, J3, TP1\u2013TP4; case/plate non-PCB items)"
+    },
+    {
+      "name": "Schematic \u2194 PCB parity",
+      "status": "PASS",
+      "detail": "49 schematic symbols match PCB value and footprint (PCB-only mechanical holes H1\u2013H4)"
+    },
+    {
+      "name": "DRC / ERC (fresh KiCad 10.0.8)",
+      "status": "PASS",
+      "detail": "0 DRC violations, 0 unconnected, 0 footprint errors, 0 ERC"
+    },
+    {
+      "name": "Via-in/under-pad containment",
+      "status": "PASS",
+      "detail": "5 drilled via hits: AE1 pad 2 + four under U4 exposed pad"
+    },
+    {
+      "name": "Gerber ZIP integrity",
+      "status": "PASS",
+      "detail": "10 members identical to Gerbers-RevU/; drill records: 108 PTH + 4 NPTH"
+    },
+    {
+      "name": "Fresh fabrication export reproducible",
+      "status": "PASS",
+      "detail": "gerbers + drill regenerated from PCB match archive modulo timestamps"
+    },
+    {
+      "name": "Stencil ZIP integrity",
+      "status": "PASS",
+      "detail": "2 members identical to Stencil-RevU/: Keychain-B_Paste.gbp, Keychain-Edge_Cuts.gm1"
+    },
+    {
+      "name": "Stencil archive reproducible",
+      "status": "PASS",
+      "detail": "fresh export matches Stencil-RevU modulo timestamps"
+    },
+    {
+      "name": "Mechanical anchors",
+      "status": "PASS",
+      "detail": "10 footprints match mechanical-anchors.json"
+    },
+    {
+      "name": "Connector / regulator / crystal / protection pin order",
+      "status": "PASS",
+      "detail": "J1 J3 BT1 SW1 Y1 D2 U2"
+    },
+    {
+      "name": "U4 pin mapping",
+      "status": "PASS",
+      "detail": "16 connected pads verified; 13 unconnected GPIO/NC pads"
+    },
+    {
+      "name": "Placement CSV",
+      "status": "PASS",
+      "detail": "38 entries match PCB value, package, position, rotation and side; AOI/mechanical-only omitted: AE1 H1\u2013H4"
+    },
+    {
+      "name": "BOM consistency",
+      "status": "PASS",
+      "detail": "24 rows; 37 populated refs, 2 DNP refs; known exclusions (AE1, J3, TP1\u2013TP4; case/plate non-PCB items)"
+    },
+    {
+      "name": "Schematic \u2194 PCB parity",
+      "status": "PASS",
+      "detail": "39 schematic symbols match PCB value and footprint (PCB-only mechanical holes H1\u2013H4)"
+    },
+    {
+      "name": "DRC / ERC (fresh KiCad 10.0.8)",
+      "status": "PASS",
+      "detail": "0 DRC violations, 0 unconnected, 0 footprint errors, 0 ERC"
+    },
+    {
+      "name": "Via-in/under-pad containment",
+      "status": "PASS",
+      "detail": "5 drilled via hits: AE1 pad 2 + four under U4 exposed pad"
+    },
+    {
+      "name": "Gerber ZIP integrity",
+      "status": "PASS",
+      "detail": "10 members identical to Gerbers-RevW/; drill records: 94 PTH + 4 NPTH"
+    },
+    {
+      "name": "Fresh fabrication export reproducible",
+      "status": "PASS",
+      "detail": "gerbers + drill regenerated from PCB match archive modulo timestamps"
+    },
+    {
+      "name": "Stencil ZIP integrity",
+      "status": "PASS",
+      "detail": "2 members identical to Stencil-RevW/: Keychain-B_Paste.gbp, Keychain-Edge_Cuts.gm1"
+    },
+    {
+      "name": "Stencil aperture omission verified",
+      "status": "PASS",
+      "detail": "B.Paste equals fresh KiCad export minus exactly the four C13/C14 flashes"
+    },
+    {
+      "name": "Root project/design/fab files identical to Rev W",
+      "status": "PASS",
+      "detail": "Keychain.kicad_pcb, Keychain.kicad_sch, RevW-BOM.csv, RevW-placement.csv, stencil ZIP"
+    },
+    {
+      "name": "Root Gerber ZIP content matches Rev W archive",
+      "status": "PASS",
+      "detail": "byte comparison differs only in creation timestamps"
+    },
+    {
+      "name": "Rev W crystal documented and consistent",
+      "status": "PASS",
+      "detail": "README, BOM, schematic and PCB all specify YSX321SL 32 MHz 12 pF"
+    },
+    {
+      "name": "Rev W RF population consistent",
+      "status": "PASS",
+      "detail": "L2 = 0R; C13/C14 = DNP in README, BOM, schematic, PCB, placement and stencil"
+    },
+    {
+      "name": "Root README.md consistent with root project files (Rev W)",
+      "status": "PASS",
+      "detail": "Rev W title, YSX321SL 32 MHz 12 pF crystal, RevW-BOM.csv/RevW-placement.csv, APL502030 cell"
+    }
+  ],
+  "warnings": [],
+  "fingerprints": {
+    "RevU/Keychain.kicad_pcb": "88c2aae28d7c24c7cca32a5151583b4c45b2ead7d7150bac90e76bba8cf1559a",
+    "RevU/Keychain.kicad_sch": "a9f0adb6d4f42b38d4b4fa878c0baba40eb3ac6593cba7643b3573725386d37f",
+    "RevU/RevU-BOM.csv": "6a6f4a510fc47e00d501695a957c55dfe5ce14dc21598a2da57ce714b7e5fb0b",
+    "RevU/RevU-placement.csv": "410fff23cf03c1df5d32de3ad9c0cdb0ab868440cc4fb567b8bc021d6f41611c",
+    "RevU/Keychain-RevU-Gerbers.zip": "29a37ca3aa806cc0a64596cc4442a58ef7010992200624cff0ca07f8ad5e62bb",
+    "RevW/Keychain.kicad_pcb": "170857a3143fdb60d3710fd2c2f3d324b626eaa822d29aead0c0e78f26f4b05f",
+    "RevW/Keychain.kicad_sch": "3a422f34b12720bf701e0b3b1a71da0ca1d77e4132378893e8e0d1f0fc58c107",
+    "RevW/RevW-BOM.csv": "93bade92f94702dfe31a15acd0b36c12c3d22b39e5c9a20b416c0aaee480b2fc",
+    "RevW/RevW-placement.csv": "d6e45925454e5632ff4f4ff9c8c06acec8beff4eabef203b35aef52e179fae56",
+    "RevW/Keychain-RevW-Gerbers.zip": "ee68669ab44da6b4ecf57c81e43f41d6ef323ba6ba612cbb49bdb763b9a5e373",
+    "RevW/Keychain-RevW-Stencil.zip": "8210dc025492a61fbc17273dd1668097242f7e414054398bf0db2ab7f7a54f5f",
+    "Keychain.kicad_pcb": "170857a3143fdb60d3710fd2c2f3d324b626eaa822d29aead0c0e78f26f4b05f",
+    "Keychain.kicad_sch": "3a422f34b12720bf701e0b3b1a71da0ca1d77e4132378893e8e0d1f0fc58c107",
+    "Keychain-RevW-Gerbers.zip": "74b3c80ce81498d97f2219487a8bff20b1d3c9b232bb25597555a1c2a961a1ce",
+    "Keychain-RevW-Stencil.zip": "8210dc025492a61fbc17273dd1668097242f7e414054398bf0db2ab7f7a54f5f"
+  },
+  "passed": 30,
+  "warning_count": 0
+}

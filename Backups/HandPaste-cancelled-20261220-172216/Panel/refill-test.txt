@@ -1,0 +1,15 @@
+B_Cu.gbl 4800 17 17
+[('ArcPoly', True, 0.5005, 41.5, 36.3, 47.1)] [('ArcPoly', True, 20.1305, 63.3705, 22.5745, 68.15175)]
+clearance 0.5
+horizontal 0.5
+B_Mask.gbs 3676 0 0
+F_Cu.gtl 630 11 11
+[('ArcPoly', True, 37.3, 41.5, 57.0195, 47.1)] [('ArcPoly', True, 0.5005, 41.5005, 20.22003, 47.1)]
+clearance 0.5
+horizontal 0.5
+F_Mask.gts 92 0 0
+NPTH.drl 16 0 0
+PTH.drl 404 0 0
+b_silkscreen.gbo 1726 4 4
+[('Line', True, 18.0826, 31.3579, 18.2507, 31.5641)] [('Line', True, 18.0826, 31.3579, 18.2507, 31.564)]
+f_silkscreen.gto 0 0 0

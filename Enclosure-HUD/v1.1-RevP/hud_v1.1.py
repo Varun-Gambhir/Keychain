@@ -1,0 +1,195 @@
+"""HUD keychain enclosure v1.1 for Keychain Rev P (36.8 x 41 board, right-side wake button SW1 + Button-N cap).
+Coordinates = RevP-with-button.step (X right, Y up, front view from +Z, mm)."""
+import cadquery as cq
+import math
+
+CX, CY = 17.7, -20.5            # board centre
+CL = 0.3
+Z_FRONT = 7.63                  # glass top 5.83 + 0.2 gap + 1.6 wall
+Z_FWALL_IN = 6.03
+Z_SPLIT = -1.0                  # same split as the Button-N cap axis
+Z_BACK = -10.6                  # battery bottom -7.755, 1.1 mm bulge room, 1.75 mm floor
+Z_FLOOR = -8.85
+
+def W(z=0):
+    return cq.Workplane("XY").workplane(offset=z)
+
+# ---------------- outline: 50 wide, rounded top corners, chamfered chin ----------------
+HW, TOP, BOT, YCH, XCH = 25.0, 26.0, -24.8, -15.5, 17.5
+R_TOP, R_CH = 6.0, 3.4
+def outline_face(inset=0.0, z=0.0):
+    hw, top, bot = HW - inset, TOP - inset, BOT + inset
+    k = inset * math.tan(math.radians(22.5))          # keep the chamfer parallel when insetting
+    pts = [(-hw, top), (hw, top), (hw, YCH + k), (XCH + k, bot), (-XCH - k, bot), (-hw, YCH + k)]
+    pts = [cq.Vector(CX + x, CY + y, z) for x, y in pts]
+    f = cq.Face.makeFromWires(cq.Wire.makePolygon(pts, close=True))
+    vt = [v for v in f.Vertices() if v.Y > CY + 0]
+    f = f.fillet2D(max(0.5, R_TOP - inset), vt)
+    vb = [v for v in f.Vertices() if v.Y < CY - 10 and abs(v.Y - (CY + YCH + k)) < 1e-3 or abs(v.Y - (CY + bot)) < 1e-3]
+    vb = [v for v in f.Vertices() if v.Y < CY - 10]
+    return f.fillet2D(R_CH, vb)
+
+def prism(z0, z1, inset=0.0):
+    return cq.Workplane("XY").add(cq.Solid.extrudeLinear(outline_face(inset, z0), cq.Vector(0, 0, z1 - z0)))
+
+C_FRONT, C_BACK = 1.3, 2.8
+body = prism(Z_BACK, Z_FRONT)
+body = body.faces(">Z").edges().chamfer(C_FRONT)
+body = body.faces("<Z").edges().chamfer(C_BACK)
+
+# raised visor brow (top band) with a 45 deg step, and a brow tick scale
+BROW_Y = CY + 18.2               # brow lower edge (abs Y)
+BROW_H = 0.6
+brow = (prism(Z_FRONT - 0.01, Z_FRONT + BROW_H, inset=C_FRONT + 0.25)
+        .intersect(W(Z_FRONT - 1).center(CX, BROW_Y + 20).rect(80, 40).extrude(3)))
+brow = brow.faces(">Z").edges().chamfer(BROW_H - 0.05)
+body = body.union(brow)
+ticks = None
+for i in range(13):
+    L = 1.9 if i % 2 == 0 else 1.1
+    x = CX - 15.0 + i * 2.5
+    t = W(Z_FRONT + BROW_H - 0.45).center(x, CY + 23.0 - L / 2).rect(0.6, L).extrude(2)
+    ticks = t if ticks is None else ticks.union(t)
+# centre index notch on the tick scale
+ticks = ticks.union(W(Z_FRONT + BROW_H - 0.45).center(CX, CY + 20.3).polygon(3, 1.6).extrude(2).rotate((CX, CY + 20.3, 0), (CX, CY + 20.3, 1), 30))
+body = body.cut(ticks)
+
+# ---------------- cavities ----------------
+def rrect(x0, x1, y0, y1, r, z0, z1):
+    return (W(z0).center((x0 + x1) / 2, (y0 + y1) / 2)
+            .rect(x1 - x0, y1 - y0).extrude(z1 - z0).edges("|Z").fillet(r))
+
+BX0, BX1, BY0, BY1 = -0.70 - CL, 36.10 + CL, -41.0 - CL, 0.0 + CL
+board_cav = rrect(BX0, BX1, BY0, BY1, 2.55, -5.4, Z_FWALL_IN).union(
+    rrect(5.3, 27.7, -26.95, -4.55, 1.5, Z_FLOOR, -5.0))   # deep only under the cell
+
+# display window: glass X 0.45..34.95, Y -29..-6
+GX0, GX1, GY0, GY1 = 0.45, 34.95, -29.0, -6.0
+WIN_M = 0.35
+WX, WY = (GX0 + GX1) / 2, (GY0 + GY1) / 2
+WW, WH, WR = GX1 - GX0 - 2 * WIN_M, GY1 - GY0 - 2 * WIN_M, 1.2
+window = W(Z_FWALL_IN - 0.1).center(WX, WY).rect(WW, WH).extrude(4).edges("|Z").fillet(WR)
+
+# light frame insert (translucent) around the window
+FR_W, FR_H, FR_R, FR_D = 37.6, 26.2, 4.2, 0.8         # pocket
+FR_CL = 0.1
+fr_pocket = W(Z_FRONT - FR_D).center(WX, WY).rect(FR_W, FR_H).extrude(3).edges("|Z").fillet(FR_R)
+light_frame = (W(Z_FRONT - FR_D).center(WX, WY).rect(FR_W - 2 * FR_CL, FR_H - 2 * FR_CL).extrude(FR_D + 0.45)
+               .edges("|Z").fillet(FR_R - FR_CL))
+light_frame = light_frame.cut(window)
+light_frame = light_frame.faces(">Z").edges().chamfer(0.3)
+_lfi = (cq.Workplane("XY").add(cq.Solid.makeLoft([
+    W(Z_FRONT + 0.45 - 0.7).center(WX, WY).rect(WW, WH).extrude(0.01).edges("|Z").fillet(WR).faces("<Z").wires().val(),
+    W(Z_FRONT + 0.46).center(WX, WY).rect(WW + 1.5, WH + 1.5).extrude(0.01).edges("|Z").fillet(WR + 0.75).faces("<Z").wires().val()])))
+light_frame = light_frame.cut(_lfi)
+
+# chin: four swept vents + a light bar (translucent insert)
+def vent(sign, y, x0, x1, dx):
+    pts = [(x0, y + 1.0), (x1, y + 1.0), (x1 - dx, y - 1.0), (x0, y - 1.0)]
+    pts = [(CX + sign * a, b) for a, b in pts]
+    return W(Z_FRONT - 0.6).polyline(pts).close().extrude(2)
+vents = None
+for s in (-1, 1):
+    for (y, x0, x1, dx) in ((CY - 15.0, 3.2, 13.6, 2.0), (CY - 19.0, 3.2, 11.6, 2.0)):
+        v = vent(s, y, x0, x1, dx).edges("|Z").fillet(0.3)
+        vents = v if vents is None else vents.union(v)
+BAR = (2.4, 7.0, 0.8)
+bar_pocket = W(Z_FRONT - BAR[2]).center(CX, CY - 17.0).slot2D(BAR[1], BAR[0], angle=90).extrude(3)
+light_bar = W(Z_FRONT - BAR[2]).center(CX, CY - 17.0).slot2D(BAR[1] - 0.2, BAR[0] - 0.2, angle=90).extrude(BAR[2] + 0.35)
+light_bar = light_bar.faces(">Z").edges().chamfer(0.25)
+
+# USB-C (J2 USB4125 shell X 6.23..15.17, Z -3.35..0.92 at Y -41)
+USB_X, USB_Z = 10.70, -1.215
+usb_hole = (cq.Workplane("XZ").workplane(offset=41.05).center(USB_X, USB_Z)
+            .rect(12.6, 6.8).extrude(12).edges("|Y").fillet(3.0))
+
+# wake button: Button-N cap (flange X 39.03..40.22, stem 8 x 4.4 from 40.22 to 44.5), centre Y -15.45, Z -1
+BTN_Y, BTN_Z = -15.45, -1.0
+X_WALL_IN = 40.25
+btn_pocket = rrect(BX1 - 0.1, X_WALL_IN, BTN_Y - 5.35, BTN_Y + 5.35, 0.3, -4.85, 2.35)
+# stadium slot matching the cap stem (8 x 4.4, r 2.2) + 0.15 clearance
+btn_slot = (cq.Workplane("YZ").workplane(offset=X_WALL_IN - 0.05).center(BTN_Y, BTN_Z)
+            .slot2D(8.3, 4.7, angle=0).extrude(12))
+# raised stadium collar around the button (guards it, follows the cap shape)
+COL_W, COL_H, COL_T = 11.3, 7.7, 1.0          # outer size, height above the side wall
+guards = (cq.Workplane("YZ").workplane(offset=CX + HW - 0.5).center(BTN_Y, BTN_Z)
+          .slot2D(COL_W, COL_H, angle=0).extrude(COL_T + 0.5))
+guards = guards.faces(">X").edges().fillet(0.6)
+_mouth = cq.Workplane("XY").add(cq.Solid.makeLoft([
+    cq.Workplane("YZ").workplane(offset=CX + HW + COL_T - 0.45).center(BTN_Y, BTN_Z).slot2D(8.3, 4.7).wires().val(),
+    cq.Workplane("YZ").workplane(offset=CX + HW + COL_T + 0.01).center(BTN_Y, BTN_Z).slot2D(9.3, 5.7).wires().val()]))
+
+# ---------------- screws (H1..H4) and key ring eyelet ----------------
+HOLES = [(2.50, -3.25), (32.90, -3.25), (32.90, -31.75), (2.50, -31.75)]   # H3 bottom-right: nylon (antenna side)
+KEY = (-3.0, 2.0, 1.35)                                                    # top-left corner eyelet, outside the board
+
+def ring(o_in, o_out, z0, z1):
+    outer = rrect(BX0 - o_out, BX1 + o_out, BY0 - o_out, BY1 + o_out, 2.55 + o_out, z0, z1)
+    inner = rrect(BX0 - o_in, BX1 + o_in, BY0 - o_in, BY1 + o_in, 2.55 + o_in, z0 - 1, z1 + 1)
+    return outer.cut(inner)
+
+body = body.union(guards)
+key_bore = W(-40).center(KEY[0], KEY[1]).circle(KEY[2]).extrude(80)
+def cone(z, up):
+    d = cq.Vector(0, 0, 1 if up else -1)
+    return cq.Workplane("XY").add(cq.Solid.makeCone(KEY[2] + 0.7, KEY[2], 0.7, cq.Vector(KEY[0], KEY[1], z), d))
+
+# ---------------- front shell ----------------
+front = body.intersect(W(Z_SPLIT).rect(300, 300).extrude(50))
+front = front.cut(board_cav).cut(window).cut(fr_pocket).cut(vents).cut(bar_pocket).cut(usb_hole)
+for (hx, hy) in HOLES:
+    boss = W(4.45).center(hx, hy).circle(2.3).extrude(Z_FWALL_IN - 4.45 + 0.2)
+    front = front.union(boss).cut(W(4.0).center(hx, hy).circle(0.85).extrude(3.0))
+front = front.cut(key_bore).cut(cone(Z_FRONT, False))
+LIP_C = 0.15
+front = front.cut(ring(-0.01, 1.0, Z_SPLIT - 0.1, 0.8))
+front = front.cut(btn_pocket).cut(btn_slot).cut(_mouth)
+
+# ---------------- back cover ----------------
+back = body.intersect(W(Z_SPLIT - 50).rect(300, 300).extrude(50))
+back = back.cut(board_cav)
+back = back.union(ring(LIP_C, 1.0 - LIP_C, Z_SPLIT - 0.5, 0.6))
+for (hx, hy) in HOLES:
+    tube = W(Z_FLOOR - 0.5).center(hx, hy).circle(2.4).extrude(-0.05 - (Z_FLOOR - 0.5))
+    back = back.union(tube)
+    back = back.cut(W(-25).center(hx, hy).circle(1.15).extrude(30))
+    back = back.cut(W(-25).center(hx, hy).circle(2.1).extrude(25 - 7.5))
+# insulating plate supports (plate X 3.5-29.5, Y -26.55..-4.95, underside Z -2.655), outside the cell
+for (px, py) in ((4.6, -9.5), (4.6, -22.0), (28.4, -9.5), (28.4, -22.0)):
+    back = back.union(W(Z_FLOOR - 0.5).center(px, py).circle(0.9).extrude(-2.72 - (Z_FLOOR - 0.5)))
+# battery corner locators (cell X 6.5-26.5, Y -25.75..-5.75)
+for (bx, by, sx, sy) in ((6.5, -5.75, -1, 1), (26.5, -5.75, 1, 1), (6.5, -25.75, -1, -1), (26.5, -25.75, 1, -1)):
+    ox, oy = bx + sx * 0.45, by + sy * 0.45
+    l1 = W(Z_FLOOR - 0.5).center(ox + sx * 0.4, oy - sy * 2.4).rect(0.8, 5.6).extrude(-5.9 - (Z_FLOOR - 0.5))
+    l2 = W(Z_FLOOR - 0.5).center(ox - sx * 2.4, oy + sy * 0.4).rect(5.6, 0.8).extrude(-5.9 - (Z_FLOOR - 0.5))
+    back = back.union(l1).union(l2)
+back = back.cut(usb_hole).cut(btn_pocket).cut(btn_slot).cut(_mouth)
+back = back.cut(key_bore).cut(cone(Z_BACK, True))
+# back plate engraving: HUD-01 // REV P (reads correctly from the back)
+_pl = cq.Plane(origin=(CX, CY - 3.0, Z_BACK), xDir=(-1, 0, 0), normal=(0, 0, -1))
+txt = cq.Workplane(_pl).text("HUD-01 // REV P", 3.0, -0.45, kind="bold", halign="center", valign="center")
+back = back.cut(txt)
+for dy in (6.0, -12.0):
+    back = back.cut(cq.Workplane(_pl).center(0, -dy).rect(26, 0.6).extrude(-0.45))
+
+parts = {"HUD_Front_Shell": front, "HUD_Back_Cover": back, "HUD_Light_Frame": light_frame, "HUD_Light_Bar": light_bar}
+
+if __name__ == "__main__":
+    import sys, os
+    out = sys.argv[1] if len(sys.argv) > 1 else "hud_out"
+    os.makedirs(out, exist_ok=True)
+    for name, p in parts.items():
+        v = p.val()
+        cq.exporters.export(p, f"{out}/{name}.step")
+        cq.exporters.export(p, f"{out}/{name}.stl", tolerance=0.01, angularTolerance=0.1)
+        bb = v.BoundingBox()
+        print(name, "valid", v.isValid(), "solids", len(p.solids().vals()), "vol", round(v.Volume(), 1),
+              "bbox", round(bb.xmin, 2), round(bb.xmax, 2), round(bb.ymin, 2), round(bb.ymax, 2), round(bb.zmin, 2), round(bb.zmax, 2))
+    asm = cq.Assembly()
+    cols = {"HUD_Front_Shell": cq.Color(0.13, 0.15, 0.17), "HUD_Back_Cover": cq.Color(0.13, 0.15, 0.17),
+            "HUD_Light_Frame": cq.Color(0.24, 0.72, 1.0), "HUD_Light_Bar": cq.Color(0.24, 0.72, 1.0)}
+    for name, p in parts.items():
+        asm.add(p, name=name, color=cols[name])
+    asm.export(f"{out}/HUD_Enclosure.step")
+    tb = front.val().fuse(back.val()).BoundingBox()
+    print("OVERALL X", round(tb.xlen, 2), "Y", round(tb.ylen, 2), "Z", round(tb.zlen, 2))

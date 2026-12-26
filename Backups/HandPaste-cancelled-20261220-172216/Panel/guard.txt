@@ -1,0 +1,9 @@
+from shapely.geometry import box
+for x in [98.6,135.4]:
+ for y in [70,111]:
+  blank=box(x,y,x+36.8,y+41)
+  interior=box(x+2.25,y+2.25,x+34.55,y+38.75).buffer(1.75,resolution=32)
+  for low,high in [(y,y+20.5),(y+20.5,y+41)]:
+   poly=blank.intersection(box(x,low,x+36.8,high))-interior
+   pts=' '.join(f'(xy {a:.6f} {b:.6f})' for a,b in list(poly.exterior.coords)[:-1])
+   out.append(sp.loads(f'(zone (net "") (layers "F&B.Cu") (uuid "{uuid.uuid4()}") (hatch edge 0.5) (connect_pads (clearance 0)) (min_thickness 0.1) (keepout (tracks allowed) (vias allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (fill (thermal_gap 0.3) (thermal_bridge_width 0.3)) (polygon (pts {pts})))'))

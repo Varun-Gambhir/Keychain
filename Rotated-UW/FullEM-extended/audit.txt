@@ -1,0 +1,24 @@
+W 0.2
+F.Cu 148 (105.65, 97.52, 119.49000000000001, 110.0) 1222.3091778298285
+F.Cu islands 1 via 1 feed 1 short 1
+RF ground contacts [105.65 106.65 105.   105.4 ]
+B.Cu 345 (106.86, 92.95, 107.72, 98.05) 1171.7348933954613
+B.Cu islands 1 via 1 feed 0 short 0
+port at 23.0 [23.  22.8 22.6 22.4 22.2 22. ] [ True False False False False False] [False False  True  True  True  True]
+RF via 107.45 97.8
+U 0.2
+F.Cu 164 (105.65, 97.52, 119.49000000000001, 110.0) 1207.034814658381
+F.Cu islands 1 via 1 feed 1 short 1
+RF ground contacts [105.65 106.65 105.   105.4 ]
+B.Cu 436 (106.86, 92.94999999999999, 107.72, 98.05) 1134.3813972344492
+B.Cu islands 2 via 2 feed 0 short 0
+port at 23.0 [23.  22.8 22.6 22.4 22.2 22. ] [ True False False False False False] [False False  True  True  True  True]
+RF via 107.45 97.8
+W 0.16
+F.Cu 148 (105.65, 97.52, 119.49000000000001, 110.0) 1222.3091778298285
+F.Cu islands 1 via 1 feed 1 short 1
+RF ground contacts [105.53 106.65 105.   105.48]
+B.Cu 345 (106.86, 92.95, 107.72, 98.05) 1171.7348933954613
+B.Cu islands 1 via 1 feed 0 short 0
+port at 23.0 [23.   22.84 22.68 22.52 22.36 22.2 ] [ True False False False False False] [False False  True  True  True  True]
+RF via 107.45 97.8

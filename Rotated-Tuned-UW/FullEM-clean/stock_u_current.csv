@@ -1,0 +1,5 @@
+run,hood,convergence,lumped,ref_ohm,dip_MHz,dip_dB,worst_BLE_dB,worst_MHz,2402_dB,2442_dB,2480_dB,R2440_ohm,X2440_ohm
+U-stock-C13C14-L2-hood-sheet-z2long,hood,CONV 83905 steps -50dB,"C13=1.5e-12,C14=1.5e-12,L2=2.4e-09",35.0,2297,-20.791,-1.603,2480,-3.38,-2.2,-1.603,10.18,38.65
+U-L2-2p4-C13-1p5-hood-sheet-z2long,hood,CONV 91344 steps -50dB,"C13=1.5e-12,L2=2.4e-09",35.0,2272,-12.869,-2.05,2480,-3.757,-2.686,-2.05,5.65,6.57
+U-L2only-2p4-hood-sheet-z2long,hood,CONV 109682 steps -50dB,L2=2.4e-09,35.0,2561,-8.518,-3.856,2402,-3.856,-4.729,-5.934,82.79,-60.87
+U-bare-bridge-hood-sheet-z2long-260k,hood,CONV 155008 steps -50dB,,35.0,2468,-5.488,-5.317,2402,-5.317,-5.44,-5.483,81.41,-49.14

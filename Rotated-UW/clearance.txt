@@ -1,0 +1,2 @@
+U front feed edge to projected crystal nets and Y1 pads (mm) 1.26 ground under centerline LINESTRING (107.45 98.2005, 107.45 105.35)
+W front feed edge to projected crystal nets and Y1 pads (mm) 1.863 ground under centerline LINESTRING (107.45 98.2005, 107.45 105.35)

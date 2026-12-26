@@ -1,0 +1,4 @@
+Please review before manufacture. Customer panel, 73.6 × 82 mm, two distinct designs with two copies each. Five joined panels. No duplication or rails.
+Two full-span V-scores per UW4-V-CUT.gbr, vertical 36.8 mm from the left, horizontal 41 mm from the top. Route only the outside profile.
+Two-layer FR4, 1.2 mm finished, 1 oz copper. Please confirm 0.25 mm via drills and double-sided tenting. Preserve the four separate solder-mask openings under each U4 and the mask over the adjacent vias. Do not expose those vias or enlarge the openings without confirmation. The minimum nominal U4 drill-edge to mask-opening gap is 0.165 mm.
+Confirm 16 non-plated 3 mm mounting holes, 328 plated 0.25 mm via holes, 60 plated 1 mm holes and 16 plated 0.6 mm wide USB shell slots per panel. Please send the CAM preview with both V-scores, solder mask and drills for approval, and confirm any extra charges.

@@ -1,0 +1,25 @@
+Qty,Refs,Part,Package
+1,L2,0 Ω jumper,0402
+2,C11 C12,1 µF X5R/X7R,0603
+1,J1,1.3 inch 128×64 SH1106 • GND VCC SCL SDA + pins,OLED4
+4,R2 R9 R10 R11,10 kΩ,0805
+1,R1,10 kΩ 1%,0805
+5,C1 C2 C3 C4 C6,10 µF 10 V X5R/X7R,0805
+3,C5 C10 C18,100 nF X5R/X7R,0603
+1,C9,470 nF X5R/X7R,0603
+2,R3 R4,5.1 kΩ 1%,0603
+1,Q1,AO3401A,SOT-23
+1,U2,AP2111H-3.3TRG1,SOT-223-3_TabPin2
+1,D1,B5819W,D_SOD-123
+1,U4,CH592F,CH592F_QFN28_4x4_P0.4_EP2.7
+0,C13 C14,DNP,0402
+1,J2,GCT USB4125-GF-A,USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal
+4,H1 H2 H3 H4,Mounting sets,"M2 screws, insulating washers, 2 mm insulated spacers"
+1,D2,PESD5V0S1BB,D_SOD-523
+1,case,Pocket Case 4,Rev N orange cap
+1,BT1,APL502030 450 mAh 20 × 30 × 5 mm • verify protection and ratings,Wire2
+1,JP1,RUN link • short wire or header with shunt,Header2
+1,plate,Smooth rigid insulating plate,20.5 x 30.5 x 0.30 mm
+1,U1,TP4056,HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm
+1,SW1,TSC017A07026A,TSC017A07026A
+1,Y1,YSX321SL 32MHz 12pF,Crystal_SMD_3225-4Pin_3.2x2.5mm

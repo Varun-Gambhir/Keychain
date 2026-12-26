@@ -1,0 +1,42 @@
+F.Cu RF area 23.536 other 1207.035 overlap 0.45 distance 0.0
+B.Cu RF area 2.011 other 1134.217 overlap 0.0 distance 0.1118
+F.Cu sheet boxes 408 cells 28878 area 288.78 mm2
+B.Cu sheet boxes 659 cells 25455 area 254.55 mm2
+x 210 0.09999999999999787
+y 261 0.09999999999999432
+z 27 0.22199999999999998
+cells 1412840
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+Operator::CalcGaussianPulsExcitation: Requested excitation pusle would be 12761 timesteps or 1.73626e-09 s long. Cutting to max number of timesteps!
+FDTD simulation size: 210x261x27 --> 1.47987e+06 FDTD cells 
+FDTD timestep is: 1.3606e-13 s; Nyquist rate: 896 timesteps @4.10141e+09 Hz
+Excitation signal length is: 300 timesteps (4.08179e-11s)
+Max. number of timesteps: 300 ( --> 1 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.6645 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -50dB was reached... 
+	You may want to choose a higher number of max. timesteps... 
+Time for 300 iterations with 1.47987e+06 cells : 0.693276 sec
+Speed: 640.381 MCells/s 
+1000.0 -3.5777599780634346 (10.154453637666617+0.004340457935850532j)
+2400.0 -3.5777582402483055 (10.154449222049163+0.010417097536098888j)
+2442.0 -3.577758166002722 (10.154449033398414+0.010599396677341433j)
+2484.0 -3.5777580904691133 (10.154448841474915+0.0107816958151681j)

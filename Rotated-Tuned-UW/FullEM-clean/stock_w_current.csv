@@ -1,0 +1,6 @@
+run,hood,convergence,lumped,ref_ohm,dip_MHz,dip_dB,worst_BLE_dB,worst_MHz,2402_dB,2442_dB,2480_dB,R2440_ohm,X2440_ohm
+W1.2hood-bare-z2long,hood,CONV 62361 steps -50dB,,50.0,2477,-14.037,-8.076,2402,-8.076,-11.707,-14.021,33.51,15.42
+W-2p4nH-C13C14-hood-sheet-z2long,hood,CONV 49348 steps -50dB,"C13=1.5e-12,C14=1.5e-12,L2=2.4e-09",50.0,2408,-9.799,-8.498,2480,-9.784,-9.376,-8.498,36.42,-27.5
+W-stackC14-2p4nH-hood-sheet-z2long,hood,CONV 52390 steps -50dB,"C13=1.5e-12,C14=3e-12,L2=2.4e-09",50.0,2466,-12.124,-6.255,2402,-6.255,-10.396,-11.338,79.52,-28.7
+W-0R-C14-hood-sheet-z2long,hood,CONV 56446 steps -50dB,C14=1.5e-12,50.0,2465,-9.416,-4.862,2402,-4.862,-8.283,-8.844,21.78,0.47
+W-M1hood-sheet-z2long,hood,CONV 50531 steps -50dB,"C13=1.2e-12,C14=1.5e-12,L2=3e-09",50.0,2535,-14.638,-6.527,2402,-6.527,-8.39,-10.932,49.29,-41.47

@@ -1,0 +1,8 @@
+Keychain prototype package • Rev U and V
+
+Read Validation/Review.html first. Production release is on hold.
+Open RevU/Keychain.kicad_pro for ESP32-H2FH4S or RevV/Keychain.kicad_pro for CH592F.
+The separate gerber archives under each revision include both plated and non-plated drill files.
+Use the stencil files corresponding to the same revision. Rev V omits C13 and C14 paste.
+Keychain-5U-5V.html and .csv list quantities for five of each and available stock where confirmed.
+The two boards share the same radiator model. See RevU/EM for the common openEMS data.

@@ -1,0 +1,16 @@
+* ['SCL', 3200, 150, 1.25]
+.options method=gear reltol=0.0005
+Vcc vcc 0 3.3
+Rup vcc a 3200
+Vctrl ctrl 0 pulse(3.3 0 100n 2n 2n 5u 11u)
+Ssink a 0 ctrl 0 sink
+.model sink SW(Ron=40 Roff=1e12 Vt=1.65)
+Ca a 0 6.349009241680006p
+Rt a b 0.0604601414680221
+Lt b out 11.773171563752783n
+Co out 0 151.34900924168p
+.tran 5n 5.5u
+.meas tran tr trig v(out) val=.99 rise=1 targ v(out) val=2.31 rise=1
+.meas tran tf trig v(out) val=2.31 fall=1 targ v(out) val=.99 fall=1
+.meas tran low find v(out) at=90n
+.end

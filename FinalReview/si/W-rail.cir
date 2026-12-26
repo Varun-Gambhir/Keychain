@@ -1,0 +1,16 @@
+* [0.35, 1, 0.6, 250]
+.options method=gear reltol=0.0005
+Vreg vcc 0 3.3
+Rsrc vcc a 0.6
+Ca a 0 10u
+Rcu a b 0.11751682122622464
+Lcu b out 32.59348508099629n
+Rcap out d .04
+Lcap d e 1n
+Cload e 0 1.1u
+Iload out 0 pulse(.005 0.35 2u 250n 250n 20u 60u)
+.tran 3n 40u
+.meas tran vmin MIN v(out)
+.meas tran vmax MAX v(out)
+.meas tran plateau find v(out) at=21u
+.end

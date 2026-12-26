@@ -1,0 +1,8 @@
+F.Cu RF area 23.536 other 1207.035 overlap 0.45 distance 0.0
+B.Cu RF area 2.011 other 1134.217 overlap 0.0 distance 0.1118
+F.Cu sheet boxes 408 cells 28878 area 288.78 mm2
+B.Cu sheet boxes 659 cells 25455 area 254.55 mm2
+x 210 0.09999999999999787
+y 261 0.09999999999999432
+z 27 0.22199999999999998
+cells 1412840

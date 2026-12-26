@@ -31,7 +31,7 @@ Qty per build,References,Part or value,Package or specification,Notes
 1,JP1 accessory,2.54 mm removable shunt,"Low profile, 4.45 mm nominal body height",Check pin engagement
 4,J1 pins,OLED header pins,"2.54 mm pitch, 0.64 mm square, 5.55 mm nominal length",If not supplied. Verify 2 mm PCB gap
 1,E1 accessory,Insulated lead,Short flexible wire,Secure to case electrode
-1,BT1 accessory,Smooth rigid insulating plate,26 x 21.6 x 0.30 mm,Independently supported
+1,BT1 accessory,Smooth rigid insulating plate,26 x 21.6 x 0.30 mm,USB edge relief 10.8 x 0.60 mm per Insulator.step. Independently supported
 3,H1 H2 H3,Mounting sets,"M2 screws, insulating washers, 2 mm insulated spacers",Select lengths for revised enclosure
 1,Case,Custom enclosure with antenna space and keyring,Adjust USB cutout to Rev G STEP,"Allow plug access, battery clearance and strain relief"
 0,TP1 TP2 TP3 TP4,PCB test pads,EN GND BOOT GND,No components required

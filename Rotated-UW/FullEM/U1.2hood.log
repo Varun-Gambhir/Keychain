@@ -1,0 +1,105 @@
+F.Cu 164 (105.65, 97.52, 119.49000000000001, 110.0) 1207.034814658381
+RF islands 1 port [ True False  True  True  True  True  True  True  True]
+B.Cu 436 (106.86, 92.94999999999999, 107.72, 98.05) 1134.3813972344492
+RF islands 2 port [False False False  True False  True False  True False]
+104
+x 212 0.19999999999999574
+y 237 0.19999999999998863
+z 38 0.22199999999999998
+openEMS - fixed number of threads: 4
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 212x237x38 --> 1.90927e+06 FDTD cells 
+FDTD timestep is: 3.31083e-13 s; Nyquist rate: 368 timesteps @4.10379e+09 Hz
+Excitation signal length is: 5245 timesteps (1.73653e-09s)
+Max. number of timesteps: 52000 ( --> 9.9142 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Warning: Unused primitive (type: Box) detected in property: Copper!
+Setup time: 1.28752 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:         1012 || Speed:  451.3 MC/s (  236 TS/s) || Energy: ~3.25e-20 (- 0.00dB)
+[@        8s] Timestep:         2024 || Speed:  444.1 MC/s (  233 TS/s) || Energy: ~3.35e-17 (- 0.00dB)
+[@       12s] Timestep:         3036 || Speed:  456.3 MC/s (  239 TS/s) || Energy: ~8.54e-16 (- 1.56dB)
+[@       16s] Timestep:         3956 || Speed:  433.7 MC/s (  227 TS/s) || Energy: ~1.75e-15 (- 0.00dB)
+[@       21s] Timestep:         4968 || Speed:  456.9 MC/s (  239 TS/s) || Energy: ~1.08e-15 (- 2.07dB)
+[@       25s] Timestep:         5980 || Speed:  438.6 MC/s (  230 TS/s) || Energy: ~1.06e-15 (- 2.18dB)
+[@       30s] Timestep:         6716 || Speed:  302.7 MC/s (  159 TS/s) || Energy: ~1.25e-15 (- 1.46dB)
+[@       34s] Timestep:         7728 || Speed:  447.8 MC/s (  235 TS/s) || Energy: ~9.39e-16 (- 2.70dB)
+[@       38s] Timestep:         8648 || Speed:  405.4 MC/s (  212 TS/s) || Energy: ~8.33e-16 (- 3.22dB)
+[@       43s] Timestep:         9660 || Speed:  452.4 MC/s (  237 TS/s) || Energy: ~4.93e-16 (- 5.50dB)
+[@       47s] Timestep:        10580 || Speed:  432.2 MC/s (  226 TS/s) || Energy: ~5.00e-16 (- 5.43dB)
+[@       51s] Timestep:        11500 || Speed:  416.3 MC/s (  218 TS/s) || Energy: ~2.12e-16 (- 9.16dB)
+[@       55s] Timestep:        12420 || Speed:  398.6 MC/s (  209 TS/s) || Energy: ~1.71e-16 (-10.09dB)
+[@     2m20s] Timestep:        12880 || Speed:   10.4 MC/s ( 5.45 TS/s) || Energy: ~1.27e-16 (-11.40dB)
+[@     2m24s] Timestep:        13800 || Speed:  437.7 MC/s (  229 TS/s) || Energy: ~6.42e-17 (-14.35dB)
+[@     9m27s] Timestep:        14444 || Speed:    2.9 MC/s ( 1.52 TS/s) || Energy: ~5.36e-17 (-15.13dB)
+[@     9m32s] Timestep:        14996 || Speed:  235.1 MC/s (  123 TS/s) || Energy: ~4.46e-17 (-15.94dB)
+[@     9m36s] Timestep:        15824 || Speed:  345.3 MC/s (  181 TS/s) || Energy: ~2.24e-17 (-18.93dB)
+[@     9m41s] Timestep:        16744 || Speed:  395.6 MC/s (  207 TS/s) || Energy: ~2.26e-17 (-18.87dB)
+[@     9m45s] Timestep:        17664 || Speed:  417.0 MC/s (  218 TS/s) || Energy: ~2.04e-17 (-19.34dB)
+[@     9m49s] Timestep:        18492 || Speed:  392.5 MC/s (  206 TS/s) || Energy: ~2.04e-17 (-19.32dB)
+[@     9m53s] Timestep:        19412 || Speed:  427.8 MC/s (  224 TS/s) || Energy: ~1.35e-17 (-21.14dB)
+[@     9m57s] Timestep:        20332 || Speed:  436.2 MC/s (  228 TS/s) || Energy: ~1.41e-17 (-20.93dB)
+[@    10m01s] Timestep:        21252 || Speed:  430.0 MC/s (  225 TS/s) || Energy: ~1.25e-17 (-21.44dB)
+[@    10m05s] Timestep:        22172 || Speed:  436.9 MC/s (  229 TS/s) || Energy: ~9.47e-18 (-22.66dB)
+[@    10m09s] Timestep:        23184 || Speed:  449.6 MC/s (  235 TS/s) || Energy: ~9.24e-18 (-22.77dB)
+[@    10m14s] Timestep:        24196 || Speed:  463.2 MC/s (  243 TS/s) || Energy: ~8.56e-18 (-23.10dB)
+[@    10m18s] Timestep:        25208 || Speed:  456.1 MC/s (  239 TS/s) || Energy: ~4.14e-18 (-26.26dB)
+[@    10m22s] Timestep:        26220 || Speed:  449.4 MC/s (  235 TS/s) || Energy: ~3.45e-18 (-27.05dB)
+[@    10m26s] Timestep:        27232 || Speed:  446.7 MC/s (  234 TS/s) || Energy: ~2.84e-18 (-27.90dB)
+[@    10m31s] Timestep:        28244 || Speed:  456.0 MC/s (  239 TS/s) || Energy: ~2.03e-18 (-29.35dB)
+[@    10m35s] Timestep:        29164 || Speed:  419.9 MC/s (  220 TS/s) || Energy: ~1.73e-18 (-30.05dB)
+[@    10m39s] Timestep:        30176 || Speed:  449.0 MC/s (  235 TS/s) || Energy: ~1.23e-18 (-31.51dB)
+[@    10m43s] Timestep:        31188 || Speed:  451.7 MC/s (  237 TS/s) || Energy: ~1.35e-18 (-31.12dB)
+[@    10m48s] Timestep:        32200 || Speed:  455.1 MC/s (  238 TS/s) || Energy: ~1.11e-18 (-31.95dB)
+[@    10m52s] Timestep:        33212 || Speed:  453.4 MC/s (  237 TS/s) || Energy: ~8.03e-19 (-33.38dB)
+[@    10m56s] Timestep:        34224 || Speed:  442.1 MC/s (  232 TS/s) || Energy: ~8.65e-19 (-33.06dB)
+[@    11m00s] Timestep:        35144 || Speed:  438.0 MC/s (  229 TS/s) || Energy: ~7.93e-19 (-33.43dB)
+[@    11m05s] Timestep:        36064 || Speed:  404.1 MC/s (  212 TS/s) || Energy: ~6.26e-19 (-34.46dB)
+[@    11m09s] Timestep:        36984 || Speed:  399.3 MC/s (  209 TS/s) || Energy: ~5.31e-19 (-35.18dB)
+[@    11m13s] Timestep:        37996 || Speed:  446.1 MC/s (  234 TS/s) || Energy: ~5.80e-19 (-34.79dB)
+[@    11m18s] Timestep:        39008 || Speed:  449.3 MC/s (  235 TS/s) || Energy: ~4.11e-19 (-36.28dB)
+[@    11m22s] Timestep:        40020 || Speed:  453.4 MC/s (  237 TS/s) || Energy: ~3.68e-19 (-36.77dB)
+[@    11m26s] Timestep:        41032 || Speed:  441.8 MC/s (  231 TS/s) || Energy: ~3.68e-19 (-36.76dB)
+[@    11m31s] Timestep:        42044 || Speed:  454.5 MC/s (  238 TS/s) || Energy: ~2.78e-19 (-37.98dB)
+[@    11m35s] Timestep:        43056 || Speed:  448.4 MC/s (  235 TS/s) || Energy: ~1.46e-19 (-40.78dB)
+[@    11m39s] Timestep:        44068 || Speed:  449.7 MC/s (  236 TS/s) || Energy: ~1.57e-19 (-40.45dB)
+[@    11m43s] Timestep:        45080 || Speed:  451.0 MC/s (  236 TS/s) || Energy: ~1.41e-19 (-40.94dB)
+[@    11m47s] Timestep:        46000 || Speed:  438.8 MC/s (  230 TS/s) || Energy: ~1.17e-19 (-41.76dB)
+[@    11m52s] Timestep:        47012 || Speed:  447.5 MC/s (  234 TS/s) || Energy: ~9.27e-20 (-42.75dB)
+[@    11m56s] Timestep:        48024 || Speed:  456.6 MC/s (  239 TS/s) || Energy: ~8.43e-20 (-43.17dB)
+[@    12m00s] Timestep:        49036 || Speed:  440.3 MC/s (  231 TS/s) || Energy: ~1.13e-19 (-41.91dB)
+[@    12m05s] Timestep:        50048 || Speed:  442.6 MC/s (  232 TS/s) || Energy: ~1.16e-19 (-41.78dB)
+[@    12m09s] Timestep:        51060 || Speed:  444.6 MC/s (  233 TS/s) || Energy: ~9.81e-20 (-42.51dB)
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -50dB was reached... 
+	You may want to choose a higher number of max. timesteps... 
+Time for 52000 iterations with 1.90927e+06 cells : 733.361 sec
+Speed: 135.38 MCells/s 
+2200.0 -11.988973495899458 (34.275705314362014-14.685308640091565j)
+2400.0 -8.448964524111013 (68.81720292567145-44.05748804555231j)
+2442.0 -4.233473459887552 (16.701899506466276-30.24813511615424j)
+2484.0 -1.8146226367261638 (5.483582093706313-11.523157351110386j)

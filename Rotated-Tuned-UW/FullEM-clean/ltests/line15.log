@@ -1,0 +1,47 @@
+openEMS - fixed number of threads: 1
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 51x41x21 --> 43911 FDTD cells 
+FDTD timestep is: 1.92583e-13 s; Nyquist rate: 633 timesteps @4.10155e+09 Hz
+Excitation signal length is: 9016 timesteps (1.73633e-09s)
+Max. number of timesteps: 20000 ( --> 2.21828 * Excitation signal length)
+openEMS::SetupFDTD: Warning, max. number of timesteps is smaller than three times the excitation. 
+	You may want to choose a higher number of max. timesteps... 
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.035334 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:        18170 || Speed:  198.7 MC/s ( 4526 TS/s) || Energy: ~2.21e-19 (-23.67dB)
+RunFDTD: Warning: Max. number of timesteps was reached before the end-criteria of -60dB was reached... 
+	You may want to choose a higher number of max. timesteps... 
+Time for 20000 iterations with 43911 cells : 4.41718 sec
+Speed: 198.819 MCells/s 
+Traceback (most recent call last):
+  File "/Users/varungambhir/Documents/Keychain/Rotated-Tuned-UW/FullEM-clean/ltests/lumped_test.py", line 26, in <module>
+    port.CalcPort(str(out),f)
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 309, in CalcPort
+    super(LumpedPort, self).CalcPort(sim_path, freq, ref_impedance, ref_plane_shift, signal_type)
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 210, in CalcPort
+    self.ReadUIData(sim_path, freq, signal_type)
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 165, in ReadUIData
+    self.u_data = UI_data(self.U_filenames, sim_path, freq, signal_type )
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 70, in __init__
+    data, col_names = _load_ui_file(os.path.join(path, fn))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 38, in _load_ui_file
+    with open(filepath) as f:
+         ^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ltests/line15/port_ut_1'

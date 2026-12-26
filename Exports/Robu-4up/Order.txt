@@ -1,0 +1,3 @@
+Customer-supplied panel 73.6 × 82 mm, two different designs, two copies each. Supply joined. No further duplication or rails.
+Apply both full-span V-scores from Robu-UW-V-CUT.gbr at 36.8 mm from left and 41 mm from top. Route outer profile only.
+Please confirm 1.2 mm FR4, two layers, 1 oz copper, 0.25 mm via drills and filled copper-capped vias under each U4 before fabrication.

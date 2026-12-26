@@ -1,0 +1,27 @@
+F.Cu RF area 22.491 other 1222.309 overlap 0.45 distance 0.0
+B.Cu RF area 2.109 other 1171.572 overlap 0.0 distance 0.1118
+F.Cu sheet boxes 256 cells 28962 area 289.62 mm2
+B.Cu sheet boxes 641 cells 25615 area 256.15 mm2
+x 210 0.09999999999999787
+y 261 0.09999999999999432
+z 27 0.22199999999999998
+cells 1412840
+Traceback (most recent call last):
+  File "/Users/varungambhir/Documents/Keychain/Rotated-Tuned-UW/FullEM-clean/model2.py", line 293, in <module>
+    main()
+  File "/Users/varungambhir/Documents/Keychain/Rotated-Tuned-UW/FullEM-clean/model2.py", line 278, in main
+    port.CalcPort(str(out), f)
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 309, in CalcPort
+    super(LumpedPort, self).CalcPort(sim_path, freq, ref_impedance, ref_plane_shift, signal_type)
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 210, in CalcPort
+    self.ReadUIData(sim_path, freq, signal_type)
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 165, in ReadUIData
+    self.u_data = UI_data(self.U_filenames, sim_path, freq, signal_type )
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 70, in __init__
+    data, col_names = _load_ui_file(os.path.join(path, fn))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/varungambhir/Documents/KiCad/openEMS/env/lib/python3.12/site-packages/openEMS/ports.py", line 38, in _load_ui_file
+    with open(filepath) as f:
+         ^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/varungambhir/Documents/Keychain/Rotated-Tuned-UW/FullEM-clean/W1.2hood-clean100/port_ut_1'

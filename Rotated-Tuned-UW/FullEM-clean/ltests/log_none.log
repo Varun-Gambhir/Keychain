@@ -1,0 +1,27 @@
+openEMS - fixed number of threads: 1
+ ---------------------------------------------------------------------- 
+ | openEMS 64bit -- version 6890c3a
+ | (C) 2010-2026 Thorsten Liebig <thorsten.liebig@gmx.de>  GPL license
+ ---------------------------------------------------------------------- 
+	Used external libraries:
+		CSXCAD -- Version: 8fb6dd4
+		hdf5   -- Version: 2.3.0
+		          compiled against: HDF5 library version: 2.3.0
+		tinyxml -- compiled against: 2.6.2
+		fparser
+		boost  -- compiled against: 1_92
+		zlib   -- Version: 1.2.12
+		          compiled against: 1.2.12
+
+Create FDTD operator (compressed SSE + multi-threading)
+FDTD simulation size: 51x41x21 --> 43911 FDTD cells 
+FDTD timestep is: 1.92583e-13 s; Nyquist rate: 633 timesteps @4.10155e+09 Hz
+Excitation signal length is: 9016 timesteps (1.73633e-09s)
+Max. number of timesteps: 30000 ( --> 3.32742 * Excitation signal length)
+Create FDTD engine (compressed SSE + multi-threading)
+Setup time: 0.039798 s
+Running FDTD engine... this may take a while... grab a cup of coffee?!?
+[@        4s] Timestep:        15800 || Speed:  171.8 MC/s ( 3913 TS/s) || Energy: ~2.21e-19 (-25.15dB)
+Time for 30000 iterations with 43911 cells : 7.52508 sec
+Speed: 175.058 MCells/s 
+none 0.0 sheet LEtype=0 | 1800MHz:Z=-59.522-1259.127j Ceff=0.070pF Leff=-111.331nH | 2200MHz:Z=-59.054-1024.681j Ceff=0.071pF Leff=-74.129nH | 2440MHz:Z=-58.724-920.560j Ceff=0.071pF Leff=-60.046nH | 2800MHz:Z=-58.111-797.152j Ceff=0.071pF Leff=-45.311nH
